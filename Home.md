@@ -25,11 +25,11 @@ Il veut donner à sa nouvelle clientèle  qui se compose essentiellement de jeun
 ![](https://github.com/GregoireAntoine/DEVWEB3/blob/main/images%20wiki/macommande.PNG)
 ## Technologies utilisées
 ## USER STORIES
-### US1 Login
-### US2 Inscription
-### US3 Acceuil
-### US4 Gamme
-### US5 Commande
+**### US1 Login**
+**### US2 Inscription**
+**### US3 Acceuil**
+**### US4 Gamme**
+**### US5 Commande**
 **DESCRIPTION** 
 Lorsque je suis sur le site je vais sur la page commande grâce au bouton commande en haut à gauche de la page. Celui-ci m'emmènera vers la page qui me permettra de choisir mes produits ainsi que  leurs quantités.
 
@@ -44,7 +44,7 @@ Vérifier que les heures et jours choisit sont dans les horaires de la boulanger
 
 Auteur : Grégoire Antoine
 
-### US6 Vérification commande
+**### US6 Vérification commande**
 **DESCRIPTION** 
 Lorsque j'ai passé commande je peux à tout moment vérifier le contenue de ma commande et la modifier jusqu'à un jour avant la date delivraison
 
