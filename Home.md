@@ -25,4 +25,10 @@ Il veut donner à sa nouvelle clientèle  qui se compose essentiellement de jeun
 ![](https://github.com/GregoireAntoine/DEVWEB3/blob/main/images%20wiki/macommande.PNG)
 ## Technologies utilisées
 ## US
+### US1 Login
+### US2 Inscription
+### US3 Acceuil
+### US4 Gamme
+### US5 Commande
+### US6 Vérification commande
 ## Liens
