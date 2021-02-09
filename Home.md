@@ -24,13 +24,44 @@ Il veut donner à sa nouvelle clientèle  qui se compose essentiellement de jeun
 ### Vérification de la commande : 
 ![](https://github.com/GregoireAntoine/DEVWEB3/blob/main/images%20wiki/macommande.PNG)
 ## Technologies utilisées
-## US
+## USER STORIES
 ### US1 Login
 ### US2 Inscription
 ### US3 Acceuil
 ### US4 Gamme
 ### US5 Commande
+**DESCRIPTION** 
+Lorsque je suis sur le site je vais sur la page commande grâce au bouton commande en haut à gauche de la page. Celui-ci m'emmènera vers la page qui me permettra de choisir mes produits ainsi que  leurs quantités.
+
+**ACCEPTATION**
+Etant donné que je veux commander des produits, je me rends sur la page dédié à cette effet.
+Etant donné que je suis logé sur le site j'ai accès à cette page.
+
+**TACHES TECHNIQUES**
+Mettre en place une liste qui permet à l'utilisateur de choisir ces produits ainsi que les quantités.
+Mettre en place un système de vision de l'intérieur du panier.
+Vérifier que les heures et jours choisit sont dans les horaires de la boulangerie.
+
+Auteur : Grégoire Antoine
+
 ### US6 Vérification commande
+**DESCRIPTION** 
+Lorsque j'ai passé commande je peux à tout moment vérifier le contenue de ma commande et la modifier jusqu'à un jour avant la date delivraison
+
+**ACCEPTATION**
+Etant donné que j'ai commandé des produits je veux vérifier ma commande, je me rends sur la page dédié à cette effet.
+Etant donné que je suis logé sur le site j'ai accès à cette page.
+Etant donné que j'ai déjà fait plusieurs commande je peux voir mes commande antérieur.
+Etant donné que je suis plus d'un jour avant la livraison de ma commande je peux la modifier.
+
+**TACHES TECHNIQUES**
+Mettre en place une liste qui permet à l'utilisateur de voir ces produits ainsi que les quantités.
+mettre en place un bouton pour pouvoir modifier la commande en attente.
+Mettre en place un système de récupération des anciennes commandes
+Vérifier que le changement ne peut pas avoir lieu minimum 24h avant la livraison de la commande.
+
+Auteur : Grégoire Antoine
+
 ## Liens
 trello : https://trello.com/b/PEhsoMSG/devwebii
 clockify : 
