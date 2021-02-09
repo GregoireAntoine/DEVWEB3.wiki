@@ -1,4 +1,4 @@
-# Site de vente en take away en ligne pour boulangerie 
+# Site de vente en ligne à emporter pour boulangerie 
 ## Présentation du projet
 ## Présentation du client
 ## Maquettes
