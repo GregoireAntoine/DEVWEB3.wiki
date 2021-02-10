@@ -28,6 +28,8 @@ Il veut donner à sa nouvelle clientèle  qui se compose essentiellement de jeun
 ### **US1 Login**
 ### **US2 Inscription**
 ### **US3 Acceuil**
+**DESCRIPTION**
+En tant qu'utilisateur je souhaite avoir accès à la page d'accueil afin d'y voir un résumé des informations de la boulangerie.
 ### **US4 Gamme**
 ### **US5 Commande**
 **DESCRIPTION** 
