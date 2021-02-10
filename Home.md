@@ -7,7 +7,7 @@ Le client est un boulanger habitant la région de Gembloux. Et qui est désireux
 Il veut donner à sa nouvelle clientèle  qui se compose essentiellement de jeune, de pouvoir passer commander en ligne avant d'aller chercher leur commande à la date et l'heure convenue.
 
 ## Maquettes
-### Inscritpion : 
+### Inscription : 
 ![](https://github.com/GregoireAntoine/DEVWEB3/blob/main/images%20wiki/inscription.PNG)
 ### Login : 
 ![](https://github.com/GregoireAntoine/DEVWEB3/blob/main/images%20wiki/login.PNG)
