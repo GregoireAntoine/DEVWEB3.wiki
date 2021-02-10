@@ -25,7 +25,23 @@ Il veut donner à sa nouvelle clientèle  qui se compose essentiellement de jeun
 ![](https://github.com/GregoireAntoine/DEVWEB3/blob/main/images%20wiki/macommande.PNG)
 ## Technologies utilisées
 ## USER STORIES
-### **US1 Login**
+### **US1 Login**  
+En tant qu'utilisateur, je veux pouvoir m'inscrire sur le site web de la boulangerie.  
+**DESCRIPTION** 
+Sur cette page d'inscription, il doit figurer un formulaire d'inscription contenant ces différents champs :  
+Prénom - Nom - Email - Mot de passe  
+En plus de ces chams à remplir, un bouton valider sera cliquable pour valider et enregistrer l'inscription.  
+
+**ACCEPTATION**
+Etant donné que j'ai rempli tous les champs du formulaire, je dois avoir accès au site web en étant connecté sur mon compte client  
+Etant donné que je me suis inscris, je dois avoir la possiblité de me connecter en tant que client sur l'interface de connection (US2)
+
+**TACHES TECHNIQUES**
+Créer le formulaire d'inscription avec les différents champs  
+Créer les routes sur l'API pour l'échange de données 
+Créer la table utilisateur sur la base de données 
+
+Auteur : Victor COTTON
 ### **US2 Inscription**
 ### **US3 Acceuil**
 **DESCRIPTION**
