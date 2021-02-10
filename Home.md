@@ -41,8 +41,10 @@ Auteur : Servais Léon
 En tant qu'utilisateur je souhaite voir toute la gamme de la boulangerie avec des photos et une petites déscription.
 
 **ACCEPTATION**
+Etant donné que je veux voir des produits, je me rends sur la page dédié à cette effet.
 
 **TACHES TECHNIQUES**
+Mettre en place des phoros qui permet à l'utilisateur de choisir ces produits ainsi que les visualier.
 
 Auteur : Servais Léon
 ### **US5 Commande**
