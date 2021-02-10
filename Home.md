@@ -30,7 +30,21 @@ Il veut donner à sa nouvelle clientèle  qui se compose essentiellement de jeun
 ### **US3 Acceuil**
 **DESCRIPTION**
 En tant qu'utilisateur je souhaite avoir accès à la page d'accueil afin d'y voir un résumé des informations de la boulangerie.
+
+**ACCEPTATION**
+
+**TACHES TECHNIQUES**
+
+Auteur : Servais Léon
 ### **US4 Gamme**
+**DESCRIPTION**
+En tant qu'utilisateur je souhaite voir toute la gamme de la boulangerie avec des photos et une petites déscription.
+
+**ACCEPTATION**
+
+**TACHES TECHNIQUES**
+
+Auteur : Servais Léon
 ### **US5 Commande**
 **DESCRIPTION** 
 Lorsque je suis sur le site je vais sur la page commande grâce au bouton commande en haut à gauche de la page. Celui-ci m'emmènera vers la page qui me permettra de choisir mes produits ainsi que  leurs quantités.
