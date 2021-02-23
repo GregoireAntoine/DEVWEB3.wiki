@@ -55,7 +55,7 @@ Mettre en place un système de vision de l'intérieur du panier.
 Vérifier que les heures et jours choisit sont dans les horaires de la boulangerie.
 
 **AFIN DE** 
-
+Afin de pouvoir commander les produits que je désire, je me rends sur la page dédiée à cette effet.
 Auteur : Grégoire Antoine
 
 ### **US4 Vérification commande**
@@ -75,7 +75,8 @@ Mettre en place un système de récupération des anciennes commandes
 Vérifier que le changement ne peut pas avoir lieu minimum 24h avant la livraison de la commande.
 
 **AFIN DE** 
-
+Afin de vérifier ma commande je me rends sur la page dédié à cet effet.
+Afin de passer la même commande que une que j'ai déjà passé, je me rends sur la page de vérification de commande.
 Auteur : Grégoire Antoine
 
 
