@@ -16,42 +16,8 @@ Il veut donner à sa nouvelle clientèle  qui se compose essentiellement de jeun
 
 
 ## USER STORIES
-### **US1 Inscription**  
-En tant que visisteur, je veux pouvoir m'inscrire sur le site web de la boulangerie.  
-**DESCRIPTION** 
-Sur cette page d'inscription, il doit figurer un formulaire d'inscription contenant ces différents champs :  
-Prénom - Nom - Email - Mot de passe  
-En plus de ces chams à remplir, un bouton valider sera cliquable pour valider et enregistrer l'inscription.  
 
-**ACCEPTATION**
-Etant donné que j'ai rempli tous les champs du formulaire, je dois avoir accès au site web en étant connecté sur mon compte client  
-Etant donné que je me suis inscris, je dois avoir la possiblité de me connecter en tant que client sur l'interface de connection (US2)
-
-**TACHES TECHNIQUES**
-Créer le formulaire d'inscription avec les différents champs  
-Créer les routes sur l'API pour l'échange de données 
-Créer la table utilisateur sur la base de données
-
-**AFIN DE** 
-
-Auteur : Victor COTTON
-### **US2 Login**  
-En tant qu'utilisateur, je veux pouvoir me connecter sur mon compte client du site de la boulangerie.  
-**DESCRIPTION** 
-Sur cette page de connexion, il doit figurer un formulaire de connexion contenant ces différents champs :  
-Email - Mot de passe  
-En plus de ces chams à remplir, un bouton valider sera cliquable pour valider et se connecter au site web de la boulangerie.  
-
-**ACCEPTATION**
-Etant donné que j'ai rempli mes données de connection, je dois avoir accès au site web en étant connecté sur mon compte client.  
-
-**TACHES TECHNIQUES**
-Créer le formulaire de connexion avec les différents champs  
-Créer les différentes routes sur l'API relative à une connexion sur site web. 
-
-**AFIN DE** 
-
-### **US3 Acceuil**
+### **US1 Acceuil**
 **DESCRIPTION**
 En tant qu'utilisateur je souhaite avoir accès à la page d'accueil afin d'y voir un résumé des informations de la boulangerie.
 
@@ -62,7 +28,7 @@ En tant qu'utilisateur je souhaite avoir accès à la page d'accueil afin d'y vo
 **AFIN DE** 
 
 Auteur : Servais Léon
-### **US4 Gamme**
+### **US2 Gamme**
 **DESCRIPTION**
 En tant qu'utilisateur je souhaite voir toute la gamme de la boulangerie avec des photos et une petites déscription.
 
@@ -75,7 +41,7 @@ Mettre en place des photos qui permet à l'utilisateur de choisir ces produits a
 **AFIN DE** 
 
 Auteur : Servais Léon
-### **US5 Commande**
+### **US3 Commande**
 **DESCRIPTION** 
 Lorsque je suis sur le site je vais sur la page commande grâce au bouton commande en haut à gauche de la page. Celui-ci m'emmènera vers la page qui me permettra de choisir mes produits ainsi que  leurs quantités.
 
@@ -92,7 +58,7 @@ Vérifier que les heures et jours choisit sont dans les horaires de la boulanger
 
 Auteur : Grégoire Antoine
 
-### **US6 Vérification commande**
+### **US4 Vérification commande**
 **DESCRIPTION** 
 Lorsque j'ai passé commande je peux à tout moment vérifier le contenue de ma commande et la modifier jusqu'à un jour avant la date delivraison
 
@@ -112,19 +78,9 @@ Vérifier que le changement ne peut pas avoir lieu minimum 24h avant la livraiso
 
 Auteur : Grégoire Antoine
 
-### **US7 Boulanger-Config**
-**DESCRIPTION**
-En tant qu'admin je souhaite modifier mon site facilement, modifier des prix, modifier des photos.
-
-**ACCEPTATION**
-Etant donné que je veux changer des données je dois me login en tant qu'admin sur mon site.
-
-**TACHES TECHNIQUES**
 
 
-**AFIN DE** 
-
-### **US8 Site-vitrine**
+### **US5 Site-vitrine**
 **DESCRIPTION**
 En tant que visiteur je veux voir la gamme de produit.
 
@@ -135,7 +91,51 @@ Etant de données que je veux voir la gamme de produit je veux une représentati
 
 
 **AFIN DE** 
+### **US6 Inscription**  
+En tant que visisteur, je veux pouvoir m'inscrire sur le site web de la boulangerie.  
+**DESCRIPTION** 
+Sur cette page d'inscription, il doit figurer un formulaire d'inscription contenant ces différents champs :  
+Prénom - Nom - Email - Mot de passe  
+En plus de ces chams à remplir, un bouton valider sera cliquable pour valider et enregistrer l'inscription.  
 
+**ACCEPTATION**
+Etant donné que j'ai rempli tous les champs du formulaire, je dois avoir accès au site web en étant connecté sur mon compte client  
+Etant donné que je me suis inscris, je dois avoir la possiblité de me connecter en tant que client sur l'interface de connection (US2)
+
+**TACHES TECHNIQUES**
+Créer le formulaire d'inscription avec les différents champs  
+Créer les routes sur l'API pour l'échange de données 
+Créer la table utilisateur sur la base de données
+
+**AFIN DE** 
+
+Auteur : Victor COTTON
+### **US7 Login**  
+En tant qu'utilisateur, je veux pouvoir me connecter sur mon compte client du site de la boulangerie.  
+**DESCRIPTION** 
+Sur cette page de connexion, il doit figurer un formulaire de connexion contenant ces différents champs :  
+Email - Mot de passe  
+En plus de ces chams à remplir, un bouton valider sera cliquable pour valider et se connecter au site web de la boulangerie.  
+
+**ACCEPTATION**
+Etant donné que j'ai rempli mes données de connection, je dois avoir accès au site web en étant connecté sur mon compte client.  
+
+**TACHES TECHNIQUES**
+Créer le formulaire de connexion avec les différents champs  
+Créer les différentes routes sur l'API relative à une connexion sur site web. 
+
+**AFIN DE** 
+### **US8 Boulanger-Config**
+**DESCRIPTION**
+En tant qu'admin je souhaite modifier mon site facilement, modifier des prix, modifier des photos.
+
+**ACCEPTATION**
+Etant donné que je veux changer des données je dois me login en tant qu'admin sur mon site.
+
+**TACHES TECHNIQUES**
+
+
+**AFIN DE** 
 
 ## Liens
 trello : https://trello.com/b/PEhsoMSG/devwebii
