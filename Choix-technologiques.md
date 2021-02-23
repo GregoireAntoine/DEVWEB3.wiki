@@ -10,11 +10,11 @@ On a choisis pur ma partie front end du html, et css qui sont les deux languages
 
 
 ## Back-End:
-On a choisis de travailler avec php qui est l’un des langages les plus utilisé sur le web. En effet celui-ci permet de faire de nombreuses choses et souvent plus facilement que d’autre langage web back-end tel que le javascript. Le php me sert de pont entre ma base de donnée et mon site mais aussi effectue diverses tâches au sein même de mon site web. 
+JavaScript est peut-être le plus apprécié des différents langages de programmation existants, et en termes de langages de programmation côté client, il y a peu d'outils qui soient comparables à JavaScript.
 
-* Avantages
-* Inconvénients
-* Alternatives
+* Avantages: Facilement extensible, Courbe d'apprentissage rapide, Langage de programmation unique, Haute performance
+* Inconvénients: Instabilité des API, Manque de soutien des bibliothèques, Modèle asynchrone
+* Alternatives: ASP.Net, Perl,....
 * Spécificités 
 
 ***
