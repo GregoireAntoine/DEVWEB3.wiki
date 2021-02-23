@@ -8,10 +8,11 @@ Il veut donner à sa nouvelle clientèle  qui se compose essentiellement de jeun
 
 ## Différents utilisateur
 
-* Visiteur: Il a juste accès au site vitrine pour voir la gamme de produit
-* User : Il peux faire des commandes
-* Boulanger : Il peut modifier ca page
-* Admin : Accès à tout
+
+    * Visiteur : Toute personne ayant accès au site/app Mobile sans compte
+    * Utilisateur : Toute personne ayant accès au site avec compte ainsi que le client
+    * Administrateur : Le client uniquement (et nous)
+
 
 
 ## USER STORIES
