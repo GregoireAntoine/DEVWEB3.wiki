@@ -21,7 +21,9 @@ Etant donné que je me suis inscris, je dois avoir la possiblité de me connecte
 **TACHES TECHNIQUES**
 Créer le formulaire d'inscription avec les différents champs  
 Créer les routes sur l'API pour l'échange de données 
-Créer la table utilisateur sur la base de données 
+Créer la table utilisateur sur la base de données
+
+**AFIN DE** 
 
 Auteur : Victor COTTON
 ### **US2 Login**  
@@ -38,6 +40,8 @@ Etant donné que j'ai rempli mes données de connection, je dois avoir accès au
 Créer le formulaire de connexion avec les différents champs  
 Créer les différentes routes sur l'API relative à une connexion sur site web. 
 
+**AFIN DE** 
+
 ### **US3 Acceuil**
 **DESCRIPTION**
 En tant qu'utilisateur je souhaite avoir accès à la page d'accueil afin d'y voir un résumé des informations de la boulangerie.
@@ -45,6 +49,8 @@ En tant qu'utilisateur je souhaite avoir accès à la page d'accueil afin d'y vo
 **ACCEPTATION**
 
 **TACHES TECHNIQUES**
+
+**AFIN DE** 
 
 Auteur : Servais Léon
 ### **US4 Gamme**
@@ -56,6 +62,8 @@ Etant donné que je veux voir des produits, je me rends sur la page dédié à c
 
 **TACHES TECHNIQUES**
 Mettre en place des phoros qui permet à l'utilisateur de choisir ces produits ainsi que les visualier.
+
+**AFIN DE** 
 
 Auteur : Servais Léon
 ### **US5 Commande**
@@ -70,6 +78,8 @@ Etant donné que je suis logé sur le site j'ai accès à cette page.
 Mettre en place une liste qui permet à l'utilisateur de choisir ces produits ainsi que les quantités.
 Mettre en place un système de vision de l'intérieur du panier.
 Vérifier que les heures et jours choisit sont dans les horaires de la boulangerie.
+
+**AFIN DE** 
 
 Auteur : Grégoire Antoine
 
@@ -88,6 +98,8 @@ Mettre en place une liste qui permet à l'utilisateur de voir ces produits ainsi
 mettre en place un bouton pour pouvoir modifier la commande en attente.
 Mettre en place un système de récupération des anciennes commandes
 Vérifier que le changement ne peut pas avoir lieu minimum 24h avant la livraison de la commande.
+
+**AFIN DE** 
 
 Auteur : Grégoire Antoine
 
