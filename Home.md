@@ -9,9 +9,9 @@ Il veut donner à sa nouvelle clientèle  qui se compose essentiellement de jeun
 ## Différents utilisateur
 
 
-    *Visiteur : Toute personne ayant accès au site/app Mobile sans compte
-    *Utilisateur : Toute personne ayant accès au site avec compte ainsi que le client
-    *Administrateur : Le client uniquement (et nous)
+    * Visiteur : Toute personne ayant accès au site/app Mobile sans compte
+    * Utilisateur : Toute personne ayant accès au site avec compte ainsi que le client
+    * Administrateur : Le client uniquement (et nous)
 
 
 
