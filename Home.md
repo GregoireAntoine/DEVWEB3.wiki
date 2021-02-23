@@ -9,9 +9,9 @@ Il veut donner à sa nouvelle clientèle  qui se compose essentiellement de jeun
 ## Différents utilisateur
 
 
-    * Visiteur : Toute personne ayant accès au site/app Mobile sans compte
-    * Utilisateur : Toute personne ayant accès au site avec compte ainsi que le client
-    * Administrateur : Le client uniquement (et nous)
+    *Visiteur : Toute personne ayant accès au site/app Mobile sans compte
+    *Utilisateur : Toute personne ayant accès au site avec compte ainsi que le client
+    *Administrateur : Le client uniquement (et nous)
 
 
 
@@ -118,6 +118,18 @@ En tant qu'admin je souhaite modifier mon site facilement, modifier des prix, mo
 
 **ACCEPTATION**
 Etant donné que je veux changer des données je dois me login en tant qu'admin sur mon site.
+
+**TACHES TECHNIQUES**
+
+
+**AFIN DE** 
+
+### **US8 Site-vitrine**
+**DESCRIPTION**
+En tant que visiteur je veux voir la gamme de produit.
+
+**ACCEPTATION**
+Etant de données que je veux voir la gamme de produit je veux une représentation simples de tout les produits
 
 **TACHES TECHNIQUES**
 
