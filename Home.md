@@ -6,6 +6,14 @@ Le projet est arrivé suite à une discussion avec mon boulanger lors du premier
 Le client est un boulanger habitant la région de Gembloux. Et qui est désireux de se digitaliser un peu étant donné les conditions sanitaires actuelles.
 Il veut donner à sa nouvelle clientèle  qui se compose essentiellement de jeune, de pouvoir passer commander en ligne avant d'aller chercher leur commande à la date et l'heure convenue.
 
+## Différents utilisateur
+
+* Visiteur: Il a juste accès au site vitrine pour voir la gamme de produit
+* User : Il peux faire des commandes
+* Boulanger : Il peut modifier ca page
+* Admin : Accès à tout
+
+
 ## USER STORIES
 ### **US1 Inscription**  
 En tant que visisteur, je veux pouvoir m'inscrire sur le site web de la boulangerie.  
@@ -61,7 +69,7 @@ En tant qu'utilisateur je souhaite voir toute la gamme de la boulangerie avec de
 Etant donné que je veux voir des produits, je me rends sur la page dédié à cette effet.
 
 **TACHES TECHNIQUES**
-Mettre en place des phoros qui permet à l'utilisateur de choisir ces produits ainsi que les visualier.
+Mettre en place des photos qui permet à l'utilisateur de choisir ces produits ainsi que les visualiser.
 
 **AFIN DE** 
 
@@ -102,6 +110,19 @@ Vérifier que le changement ne peut pas avoir lieu minimum 24h avant la livraiso
 **AFIN DE** 
 
 Auteur : Grégoire Antoine
+
+### **US7 Boulanger-Config**
+**DESCRIPTION**
+En tant qu'admin je souhaite modifier mon site facilement, modifier des prix, modifier des photos.
+
+**ACCEPTATION**
+Etant donné que je veux changer des données je dois me login en tant qu'admin sur mon site.
+
+**TACHES TECHNIQUES**
+
+
+**AFIN DE** 
+
 
 ## Liens
 trello : https://trello.com/b/PEhsoMSG/devwebii
