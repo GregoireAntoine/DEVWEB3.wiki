@@ -13,6 +13,8 @@ Il veut donner à sa nouvelle clientèle  qui se compose essentiellement de jeun
 * Utilisateur : Toute personne ayant accès au site avec compte ainsi que le client
 * Administrateur : Le client uniquement (et nous)
 
+## CHOIX DES TECHNOLOGIES
+
 ## USER STORIES
 
 ### **US1 Acceuil**
@@ -134,6 +136,22 @@ Mettre en place une page de configuration du site via un mot de passe et un iden
 pouvoir modifier le prix et les produits et d'en ajouter ou supprimer, je dois avoir une page dédiée à cet effet.
 
 Auteur : Igor Vandervelden
+
+### **US9 Système de vérification des commandes fantômes (téléphone, bot)**
+
+**DESCRIPTION**
+
+
+**ACCEPTATION**
+
+
+**TACHES TECHNIQUES**
+
+
+**AFIN DE** 
+
+
+Auteur : Servais Léon
 
 ## Liens
 trello : https://trello.com/b/PEhsoMSG/devwebii
