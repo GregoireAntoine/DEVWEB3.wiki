@@ -19,13 +19,16 @@ Il veut donner à sa nouvelle clientèle  qui se compose essentiellement de jeun
 
 ### **US1 Acceuil**
 **DESCRIPTION**
-En tant qu'utilisateur je souhaite avoir accès à la page d'accueil afin d'y voir un résumé des informations de la boulangerie.
+En tant qu'utilisateur je souhaite avoir accès à la page d'accueil sur laquelle je dois voir les informations générale de la boulangerie ainsi que des potentielles actualités, tel qu'un changement d'horaire ou d'ajout de nouveaux produits
 
 **ACCEPTATION**
+Etant donné que je veux avoir des informations sur la boulangerie, en me connectant / ouvrant l'application j'arrive directement sur cette page.
 
 **TACHES TECHNIQUES**
+Mettre en place une page d'accueil regroupant les informations de la boulangerie. 
 
 **AFIN DE** 
+ d'avoir une vue général de la boulangerie et de son activité je me rend sur la page d'accueil. 
 
 Auteur : Servais Léon
 ### **US2 Gamme**
@@ -114,10 +117,13 @@ Créer le formulaire de connexion avec les différents champs
 Créer les différentes routes sur l'API relative à une connexion sur site web. 
 
 **AFIN DE** 
+De pouvoir créer mon compte via une page dédié.
+
+Auteur : Vandervelden Igor
 
 ### **US8 Boulanger-Config**
 **DESCRIPTION**
-En tant qu'admin je souhaite modifier mon site facilement, modifier des prix, modifier des photos.
+En tant qu'admin je souhaite modifier mon site facilement via une page de configuration qui me permettra de voir l'ensemble de mes articles ainsi que leurs prix et photo. Via cette page je dois pouvoir supprimer, ajouter et modifier mes articles.
 
 **ACCEPTATION**
 Etant donné que je veux changer des données je dois me login en tant qu'admin sur mon site.
@@ -126,9 +132,10 @@ Etant donné que je veux changer des données je dois me login en tant qu'admin 
 Mettre en place une page de configuration du site via un mot de passe et un identifiant sécurisé.
 
 **AFIN DE** 
+pouvoir modifier le prix et les produits et d'en ajouter ou supprimer, je dois avoir une page dédiée à cet effet.
 
-Auteur Igor Vandervelden
-Afin de pouvoir modifier le prix et les produits, je dois avoir une page dédiée à cet effet.
+Auteur : Igor Vandervelden
+
 ## Liens
 trello : https://trello.com/b/PEhsoMSG/devwebii
 clockify : https://clockify.me/dashboard
