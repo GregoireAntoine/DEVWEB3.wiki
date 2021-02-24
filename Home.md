@@ -80,18 +80,6 @@ Afin de passer la même commande que une que j'ai déjà passé, je me rends sur
 Auteur : Grégoire Antoine
 
 
-
-### **US5 Site-vitrine**
-**DESCRIPTION**
-En tant que visiteur je veux voir la gamme de produit.
-
-**ACCEPTATION**
-Etant de données que je veux voir la gamme de produit je veux une représentation simples de tout les produits
-
-**TACHES TECHNIQUES**
-
-
-**AFIN DE** 
 ### **US6 Inscription**  
 En tant que visisteur, je veux pouvoir m'inscrire sur le site web de la boulangerie.  
 **DESCRIPTION** 
@@ -134,10 +122,10 @@ En tant qu'admin je souhaite modifier mon site facilement, modifier des prix, mo
 Etant donné que je veux changer des données je dois me login en tant qu'admin sur mon site.
 
 **TACHES TECHNIQUES**
-
+Mettre en place une page de configuration du site via un mot de passe et un identifiant sécurisé.
 
 **AFIN DE** 
-
+Afin de pouvoir modifier le prix et les produits, je dois avoir une page dédiée à cet effet.
 ## Liens
 trello : https://trello.com/b/PEhsoMSG/devwebii
 clockify : https://clockify.me/dashboard
