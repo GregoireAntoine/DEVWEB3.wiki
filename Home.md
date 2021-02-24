@@ -28,7 +28,7 @@ Etant donné que je veux avoir des informations sur la boulangerie, en me connec
 Mettre en place une page d'accueil regroupant les informations de la boulangerie. 
 
 **AFIN DE** 
- d'avoir une vue général de la boulangerie et de son activité je me rend sur la page d'accueil. 
+D'avoir une vue général de la boulangerie et de son activité je me rend sur la page d'accueil. 
 
 Auteur : Servais Léon
 ### **US2 Gamme**
@@ -42,6 +42,7 @@ Etant donné que je veux voir des produits, je me rends sur la page dédié à c
 Mettre en place des photos qui permet à l'utilisateur de choisir ces produits ainsi que les visualiser.
 
 **AFIN DE** 
+
 
 Auteur : Servais Léon
 ### **US3 Commande**
