@@ -42,6 +42,7 @@ Etant donné que je veux voir des produits, je me rends sur la page dédié à c
 Mettre en place des photos qui permet à l'utilisateur de choisir ces produits ainsi que les visualiser.
 
 **AFIN DE** 
+Donné une vue sur les produits proposés et d'attirer les client plus facilment.
 
 
 Auteur : Servais Léon
