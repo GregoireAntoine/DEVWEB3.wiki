@@ -13,10 +13,6 @@ Il veut donner à sa nouvelle clientèle  qui se compose essentiellement de jeun
 * Utilisateur : Toute personne ayant accès au site avec compte ainsi que le client
 * Administrateur : Le client uniquement (et nous)
 
-## Choix des technologies
-Pour la partie back end nous avons décidé d'utiliser NODE.JS car certains d'entre nous ont déjà une certaine expérience avec ce langage.
-Pour le Front End, nous avons décidé d'utiliser React.js car certains d'entre nous ont déjà une certaines expérience avec ce language. Et il est assez aisé de faire fonction les deux langage différent l'un avec l'autre.
-
 ## USER STORIES
 
 ### **US1 Acceuil**
