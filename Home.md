@@ -114,6 +114,7 @@ Créer le formulaire de connexion avec les différents champs
 Créer les différentes routes sur l'API relative à une connexion sur site web. 
 
 **AFIN DE** 
+
 ### **US8 Boulanger-Config**
 **DESCRIPTION**
 En tant qu'admin je souhaite modifier mon site facilement, modifier des prix, modifier des photos.
@@ -125,6 +126,8 @@ Etant donné que je veux changer des données je dois me login en tant qu'admin 
 Mettre en place une page de configuration du site via un mot de passe et un identifiant sécurisé.
 
 **AFIN DE** 
+
+Auteur Igor Vandervelden
 Afin de pouvoir modifier le prix et les produits, je dois avoir une page dédiée à cet effet.
 ## Liens
 trello : https://trello.com/b/PEhsoMSG/devwebii
