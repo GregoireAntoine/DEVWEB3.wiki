@@ -140,16 +140,17 @@ Auteur : Igor Vandervelden
 ### **US9 Système de vérification des commandes fantômes (téléphone, bot)**
 
 **DESCRIPTION**
-
+En tant que boulanger je veux éviter des commandes fantômes.
 
 **ACCEPTATION**
-
+Etant donné que le boulanger veux que fabriquer ce qui est réelment demander.
+Etant donné que le boulanger ne veux pas gaspiller des ressources.
 
 **TACHES TECHNIQUES**
-
+Mettre en place des mécanismes de vérification si une commande est suspecte.
 
 **AFIN DE** 
-
+Afin de que produire ce qu'il est demander.
 
 Auteur : Servais Léon
 
