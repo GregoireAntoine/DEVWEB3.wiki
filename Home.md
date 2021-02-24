@@ -17,7 +17,7 @@ Il veut donner à sa nouvelle clientèle  qui se compose essentiellement de jeun
 
 ## USER STORIES
 
-### **US1 Acceuil**
+### **US1 Accueil**
 **DESCRIPTION**
 En tant qu'utilisateur je souhaite avoir accès à la page d'accueil sur laquelle je dois voir les informations générale de la boulangerie ainsi que des potentielles actualités, tel qu'un changement d'horaire ou d'ajout de nouveaux produits
 
@@ -84,7 +84,7 @@ Afin de passer la même commande que une que j'ai déjà passé, je me rends sur
 Auteur : Grégoire Antoine
 
 
-### **US6 Inscription**  
+### **US5 Inscription**  
 En tant que visisteur, je veux pouvoir m'inscrire sur le site web de la boulangerie.  
 **DESCRIPTION** 
 Sur cette page d'inscription, il doit figurer un formulaire d'inscription contenant ces différents champs :  
@@ -103,7 +103,7 @@ Créer la table utilisateur sur la base de données
 **AFIN DE** 
 
 Auteur : Victor COTTON
-### **US7 Login**  
+### **US6 Login**  
 En tant qu'utilisateur, je veux pouvoir me connecter sur mon compte client du site de la boulangerie.  
 **DESCRIPTION** 
 Sur cette page de connexion, il doit figurer un formulaire de connexion contenant ces différents champs :  
@@ -122,7 +122,7 @@ De pouvoir créer mon compte via une page dédié.
 
 Auteur : Vandervelden Igor
 
-### **US8 Boulanger-Config**
+### **US7 Boulanger-Config**
 **DESCRIPTION**
 En tant qu'admin je souhaite modifier mon site facilement via une page de configuration qui me permettra de voir l'ensemble de mes articles ainsi que leurs prix et photo. Via cette page je dois pouvoir supprimer, ajouter et modifier mes articles.
 
@@ -137,7 +137,7 @@ pouvoir modifier le prix et les produits et d'en ajouter ou supprimer, je dois a
 
 Auteur : Igor Vandervelden
 
-### **US9 Système de vérification des commandes fantômes (téléphone, bot)**
+### **US8 Système de vérification des commandes fantômes (téléphone, bot)**
 
 **DESCRIPTION**
 En tant que boulanger je veux éviter des commandes fantômes.
@@ -152,8 +152,9 @@ Mettre en place des mécanismes de vérification si une commande est suspecte.
 **AFIN DE** 
 Afin de que produire ce qu'il est demander.
 
-Auteur : Servais Léon
+Auteur : Cotton Victor
 
 ## Liens
-trello : https://trello.com/b/PEhsoMSG/devwebii
-clockify : https://clockify.me/dashboard
+Trello : https://trello.com/b/PEhsoMSG/devwebii  
+Clockify : https://clockify.me/dashboard  
+Grille Cotation : https://ephec-my.sharepoint.com/:x:/g/personal/he201681_students_ephec_be/EbBVOoG74aFDouqm8J4PZwEBiKQGyspu06F3nJAhv-Ptlw?e=KiOE6L&fbclid=IwAR3nH2cjR1U-n0kUHGJF4dL-cPyI3Dbdt8JS-9MlXbRx8uPZ2PazDG0DEXo
