@@ -13,8 +13,6 @@ Il veut donner à sa nouvelle clientèle  qui se compose essentiellement de jeun
 * Utilisateur : Toute personne ayant accès au site avec compte ainsi que le client
 * Administrateur : Le client uniquement (et nous)
 
-## CHOIX DES TECHNOLOGIES
-
 ## USER STORIES
 
 ### **US1 Accueil**
