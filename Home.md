@@ -164,6 +164,7 @@ Auteur : Cotton Victor
 
 10/02/2021 : Validation du cahier de charges et lancement du projet.
 
+10/03/2021 : suggestion des modifications demander par le professeur et validation instantané de la part du boulanger.
 
 ## Liens
 Trello : https://trello.com/b/PEhsoMSG/devwebii  
