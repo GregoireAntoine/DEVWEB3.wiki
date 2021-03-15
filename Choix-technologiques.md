@@ -24,7 +24,7 @@ Node.js nous permet de faire du Full-Stack en JavaScript.
 Le gestionnaire de paquets npm est très facile d'utilisation et très bien fourni. La communauté est très active donc ça permet de trouver rapidement des solutions aux problèmes rencontrés.
 
 On gagne également du temps en utilisant Node.js car on n'a pas besoin de réapprendre quelque chose de nouveau comme on a déjà travaillé avec.  
-
+vant Node.js, JavaScript était uniquement utilisé pour le développement frontend (côté client). Il était nécessaire d'utiliser un autre langage de programmation pour la partie backend (côté serveur). En pratique, vous étiez obligé d'avoir deux équipes de développeurs, une pour le frontend et une autre pour le backend. Avec la popularité croissante de Node.js, le mythe du développeur fullstack est devenu réalité. Aujourd'hui, il est possible de coder les deux parties d'une application web en JavaScript. C'est un gain de temps pour le développeur et une économie d'argent pour l'entreprise.Node.js est une plateforme logicielle libre en JavaScript intégrant un serveur HTTP. Son fonctionnement est basé sur une boucle événementielle lui permettant de supporter de fortes montées en charge. L’utilisation de Node.js en tant que serveur web permet de traiter un gros volume de requêtes simultanément de manière efficace. Cette performance élevée s’explique par une conception asynchrone (modèle non bloquant) permettant d’éviter les attentes. Ainsi, plusieurs requêtes peuvent être lancées en parallèle. Les résultats sont traités au fil de l'eau.Node.js rassemble une grande communauté de développeurs passionnés. Il existe des Mooc, des webinaires ou des cours en ligne pour apprendre à utiliser Node.js. Les articles spécialisés et les événements permettent de partager les avancées de Node.js. Des Meetup, des conférences ou des formations sont accessibles dans toutes les grandes villes. Node.js c'est avant tout du JavaScript et du JS il y en a partout. Node.js n’est plus la petite dernière des technologies. C'est une technologie utilisée et éprouvée par les géants du web : Netflix, Trello, PayPal, LinkedIn, Walmart, Uber, Medium, Groupon, Ebay ou la NASA.
 ### MariaDB  
 Nous avons besoin d'une base de données structurée. MariaDB est en plus open source et possède une grande communauté, ce qui est pratique pour faire des recherches. C'est également pratique pour nous car nous sommes habitués à utiliser MySQL et MariaDB est très ressemblant (MariaDB est un fork de MySQL).
 
@@ -35,4 +35,6 @@ https://www.ocsigroup.fr/blog/reactjs-vs-angular-quel-est-le-meilleur
 https://www.acseo.fr/6-raisons-daimer-reactjs
 
 https://www.pierre-giraud.com/bootstrap-apprendre-cours/introduction/
+
+https://www.smooth-code.com/articles/6-raisons-de-choisir-node-js
 ***
