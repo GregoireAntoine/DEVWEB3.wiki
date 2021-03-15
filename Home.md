@@ -143,16 +143,25 @@ Mettre en place des mécanismes de vérification si une commande est suspecte.
 Auteur : Cotton Victor
 ## Discussions avec le boulanger 
 12/07/2020 : Propositions de mon idée de projet à mon boulanger.
+
 13/07/2020 : Rencontre avec le boulanger pour discuter des différents aspects.
+
 15/07/2020 : Mise au points des différentes idées avancées.
+
 18/07/2020 : Envoie du premier cahier de charge à mon boulanger.
+
 19/07/2020 : Validation du cahier de charge.
+
 21/08/2020 : Annonce que le projet à prit énormément de retard et ne sera pas délivrable pour la date voulue.
 
 02/02/2021 : Reprise de contact avec le boulanger.
+
 04/02/2021 : Il me confirme le besoin de ce site. 
+
 06/02/2021 : Nous discutons ensemble des besoins du sites au cas où ils auraient évolués.
+
 08/02/2021 : discussions de tous les aspects nécessaire et création d'un cahier de charge.
+
 10/02/2021 : Validation du cahier de charges et lancement du projet.
 
 
