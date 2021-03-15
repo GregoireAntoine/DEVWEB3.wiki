@@ -10,7 +10,7 @@ Lors d'un sondage,  React est couramment utilisé par 53 % des sondés, tandis q
 Le choix de Bootstrap nous a semblé le plus judicieux pour plusieurs raisons.  
 Tout d'abord, pour son système de grille qui nous permettra de développer notre site web pour n'importe quel type d'écran.
 De plus, il nous propose une très grande collection de composants.
-Enfin, possède une très grande communauté sur qui nous pourront compter pour avoir de l’aide ou plus encore réutiliser les composants de la communauté.
+Enfin, possède une très grande communauté sur qui nous pourront compter pour avoir de l’aide ou plus encore réutiliser les composants de la communauté. React est centré sur JavaScript en encapsulant le HTML dans JS. ReactJS produit du code « propre » (simple à lire), sa lecture permet de déterminer immédiatement quelles sont les fonctionnalités de votre application. Ce qui est essentiel pour la maintenance et l’expansion de votre projet dans le temps. ReactJS à pris le concept de Shadow DOM et du framework PolymerJS et l’a poussé à un niveau supérieur. React.js n’utilise pas Shadow DOM – à la place il vous donne l’habilité de créer vos propre composant que vous pourrez réutiliser plus tard, combiner, et/ou inclure dans le cœur de votre contenu. Cette fonctionnalité à elle seule est un gage de productivité de par la facilité à définir et manipuler vos propres composants. C’est LA fonctionnalité qui fait la différence par rapport aux autres frameworks. Grâce à l’utilisation d’un serveur Node, le code va pouvoir être généré côté client ET côté serveur (un peu comme du PHP donc… tout en gardant les avantages du Javascript !) à la différence des autres frameworks JS traditionnels (Backbone.js, AngularJS, Ember.js, etc.) qui de manière native exécutent le code seulement côté client (dans le navigateur). Jusqu’à présent il était obligatoire de faire passer un bot (service gratuit ou payant) pour qu’il crée des fichiers HTML référençables.
 ***
 
 
@@ -28,4 +28,6 @@ Nous avons besoin d'une base de données structurée. MariaDB est en plus open s
 
 ### SOURCE
 https://www.ocsigroup.fr/blog/reactjs-vs-angular-quel-est-le-meilleur
+
+https://www.acseo.fr/6-raisons-daimer-reactjs
 ***
