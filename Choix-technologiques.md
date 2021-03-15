@@ -33,4 +33,6 @@ Nous avons besoin d'une base de données structurée. MariaDB est en plus open s
 https://www.ocsigroup.fr/blog/reactjs-vs-angular-quel-est-le-meilleur
 
 https://www.acseo.fr/6-raisons-daimer-reactjs
+
+https://www.pierre-giraud.com/bootstrap-apprendre-cours/introduction/
 ***
