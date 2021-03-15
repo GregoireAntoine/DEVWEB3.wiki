@@ -141,7 +141,7 @@ Mettre en place des mécanismes de vérification si une commande est suspecte.
 
 
 Auteur : Cotton Victor
-## Discussions avec le boulanger
+## Discussions avec le boulanger /n
 12/07/2020 : Propositions de mon idée de projet à mon boulanger.
 13/07/2020 : Rencontre avec le boulanger pour discuter des différents aspects.
 15/07/2020 : Mise au points des différentes idées avancées.
