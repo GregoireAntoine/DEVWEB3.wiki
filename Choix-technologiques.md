@@ -39,6 +39,11 @@ Mode DEBUG amélioré
 Moteur ARIA amélioré pour les requêtes complexes, le moteur privilégiant le stockage des tables temporaires dans la mémoire plutôt que sur disque.
 Réorganisation et optimisations des jeux de tests.
 
+## _**Sequelize :**_ 
+Sequelize est un ORM basé sur les promesses. Cette librairie puissante et pratique, elle nous permet d'avoir un code clair et solide.
+## _**PassportJS :**_
+Un middleware qui nous permet la gestion d'utilisateurs (Création, connexion, etc.). 
+
 
 
 
