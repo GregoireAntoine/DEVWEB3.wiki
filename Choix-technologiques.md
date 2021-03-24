@@ -82,10 +82,12 @@ Réorganisation et optimisations des jeux de tests.
 Nous pouvons dire avec certitude que mariadb contrairement à mysql et mongodb utilise pour le;moment plus de technologie et est vouez à un avenir plus solide que les deux solutions citées précédemment car les developpeurs aujourd'hui aiment les outils open source, c'est une sorte d'assurance qualité mais aussi le fait d'utiliser un nombre incalculable de technologies supplémentaire lui confère une place très sérieuse dans les années à venir et donc nous trouvons important de ce familiarisé avec des technologies qui l'ont pense, seront les technologies par défaut de demain.
 
 ## _**Sequelize :**_ 
-Sequelize est un ORM basé sur les promesses. Cette librairie puissante et pratique, elle nous permet d'avoir un code clair et solide.
-## _**PassportJS :**_
-Un middleware qui nous permet la gestion d'utilisateurs (Création, connexion, etc.). 
+Est un ORM bien connu et basé sur la promesse pour Node.js. avec une grande variété de fonctionnalités. Il prend en charge une grande variété de dialectes, y compris; PostgreSQL, MySQL, SQLite, MSSQL et MariaDB.
 
+Il dispose d'une documentation décente et facilement navigable et d'une multitude de tutoriels et de guides. C'est aussi un ORM très stable et très apprécié. Parmi ses avantages, il permet une meilleure gestion des exceptions ou des résultats inattendus, et dispose également d'un middleware qui permet des messages d'erreur personnalisés pour chaque champ.
+
+## _**PassportJS :**_
+Passport est un middleware d'authentification pour Node.js. Extrêmement flexible et modulaire, Passport peut être intégré discrètement à n'importe quelle application web basée sur Express. Un ensemble complet de stratégies permet l'authentification à l'aide d'un nom d'utilisateur et d'un mot de passe.
 
 
 
