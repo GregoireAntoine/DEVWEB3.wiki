@@ -5,8 +5,9 @@
 ### Config
 
 <p> Le fichier config contient 3 fichier </p>
-* config : qui permet la connexion à la base de donnée;
-* db : qui contient les information relative à la connexion à la bdd;
+
+* config : qui permet la connexion à la base de donnée
+* db : qui contient les information relative à la connexion à la bdd
 * passport : qui permet de configurer le middleware passportJs permettant de gérer la connexion de comptes
 
 ### Controllers
