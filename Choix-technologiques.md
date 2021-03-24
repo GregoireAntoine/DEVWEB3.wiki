@@ -5,7 +5,7 @@ Avec cette bibliothèque il est possible de développer en JavaScript classique,
 Nous utiliserons aussi Flux et Redux afin de compléter au mieux React pour faire de celui-ci un réel framework.
 
 
-De plus, React est beaucoup plus facile à apprendre qu’Angular, et n’agit que très peu sur le DOM car il utilise une DOM virtuel.
+De plus, React est beaucoup plus facile qu’Angular, et n’agit que très peu sur le DOM car il utilise une DOM virtuel.
 
 
 Concernant le développement web, le framework ReactJS sera utilisé. 
@@ -47,9 +47,6 @@ Comparé à Angular et react, bootstrap nous permet de pousser beaucoup plus loi
 Node.js nous permet de faire du Full-Stack en JavaScript.
 
 Le gestionnaire de paquets npm est très facile d'utilisation et très bien fourni. La communauté est très active donc ça permet de trouver rapidement des solutions aux problèmes rencontrés.
-
-On gagne également du temps en utilisant Node.js car on n'a pas besoin de réapprendre quelque chose de nouveau comme on a déjà travaillé avec.  
-vant Node.js, JavaScript était uniquement utilisé pour le développement frontend (côté client). 
 
 Il était nécessaire d'utiliser un autre langage de programmation pour la partie backend (côté serveur). En pratique, vous étiez obligé d'avoir deux équipes de développeurs, une pour le frontend et une autre pour le backend. Avec la popularité croissante de Node.js, le mythe du développeur fullstack est devenu réalité. Contrairement à d'autre langage, sachant que nous travaillons déjà avec des outils js, qui ne nous permettent pas de faier facilement du développement fullstack pour chacun des membres du groupe. Si nous avions choisi Django je pense qu'il nous aurait été plus difficile de réaliser le back-end étant donné que Django fonctionne en python langage que nous métrisons peu ou même pas du tout. Donc l'utilisation de Django nous aurait encore un peu plus ralenti dans la réalisation de notre site.
 
