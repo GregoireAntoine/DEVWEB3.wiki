@@ -18,6 +18,7 @@ Auteur : Grégoire Antoine
 ### **US2 Accueil**
 **DESCRIPTION**
 Lorsque je me rend sur le site, j'arrive sur une page d'acceuil afin d'être mit au courant de ce que fait ce site, qui est le gérant et quel est le but de celui-ci.
+
 **ACCEPTATION**
 Etant donné que je me suis rendu sur ce site j'arrive sur cette page d'acceuil.
 
