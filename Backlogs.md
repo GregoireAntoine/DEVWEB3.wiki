@@ -119,6 +119,7 @@ Auteur : Vandervelden Igor
  * En tant qu'admin je souhaite modifier mon site facilement via une page de configuration.
 
 **DESCRIPTION**
+
 Cette page devra fournir un panel d'informations et d'options reprise ci-dessous :
  
  * Visualiser l'ensemble des articles ainsi que leurs prix et photo.
@@ -142,6 +143,7 @@ Cette page devra fournir un panel d'informations et d'options reprise ci-dessous
  * La suppression de produit fera appel à des fonctions qui utilisent des requêtes PATCH de l’API
 
 **ACCEPTATION**
+
  * Etant donné que je veux changer des données je dois me login en tant qu'admin sur mon site.
  * Etant donné que je veux ajouter des produits sur mon site, une page permettant de le faire dois y figurer
  * Etant donné que je veux modifier des produits sur mon site, un bouton et une page le permettant dois y figurer
@@ -149,6 +151,7 @@ Cette page devra fournir un panel d'informations et d'options reprise ci-dessous
 
 
 **TACHES TECHNIQUES**
+
  * Créer le formulaire de modification de produits 
  * Créer le formulaire d'ajout de produits 
  * Créer les différentes routes sur l'API relative à la suppression, modification et ajout de produits.
