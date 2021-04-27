@@ -1,17 +1,17 @@
 ## USER STORIES
 ### **US 1 Commande**
 **DESCRIPTION** 
-Lorsque je suis sur le site je vais sur la page commande grâce au bouton commande en haut à gauche de la page. Afin de pouvoir y passer ma commande.
+Lorsque je suis sur la page d'acceuil je peux voir un bouton dans la bannière ("COMMANDER"). Lorsque je clique sur celui-ci je suis redirigé vers la page conenant la gamme de produit proposée par la boulangerie(US3). Afin de pouvoir y passer ma commande.
 
 **ACCEPTATION**
-Etant donné que je veux commander des produits, je me rends sur la page dédié à cette effet.
+Etant donné que je veux commander des produits, je me rends sur la page dédié à cette effet en cliquant sur le bouton COMMANDER.
 Etant donné que je suis logé sur le site j'ai accès à cette page.
 
 **TACHES TECHNIQUES**
 Mettre en place une liste qui permet à l'utilisateur de choisir ces produits ainsi que les quantités.
 Mettre en place un système de vision de l'intérieur du panier.
 Vérifier que les heures et jours choisit sont dans les horaires de la boulangerie.
-
+Mettre en place le bouton qui dirige vers cette page.
 
 Auteur : Grégoire Antoine
 
