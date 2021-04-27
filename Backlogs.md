@@ -86,6 +86,7 @@ Auteur : Victor COTTON
  * En tant qu'utilisateur, je veux pouvoir me connecter sur mon compte client du site de la boulangerie. Afin d'avoir accès à l'intégralité du site.
 
 **DESCRIPTION** 
+
 Sur cette page de connexion, il doit figurer un formulaire de connexion contenant ces différents champs :  
  * Email
  * Mot de passe  
@@ -99,10 +100,12 @@ En plus de ces champs à remplir, un bouton valider sera cliquable pour valider 
 
 
 **ACCEPTATION**
+
  * Etant donné que j'ai rempli mes données de connexion, je dois avoir accès au site web en étant connecté sur mon compte client.
  * Etant donné que j'ai mal remplis mes données de connexion, un message apparait en me disant que celles-ci ont mal été encodée tout en permettant de réessayer.  
 
 **TACHES TECHNIQUES**
+
 Créer le formulaire de connexion avec les différents champs  
 Créer les différentes routes sur l'API relative à une connexion sur site web. 
 
