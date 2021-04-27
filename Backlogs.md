@@ -30,11 +30,12 @@ Auteur : Grégoire Antoine
 
 ### **US3 Gamme**
 **DESCRIPTION**
-En tant qu'utilisateur je désir voir l'assortiment de produits que je peux commander. Afin d'être sur que le ou les produits que je veux son vendu par ce site. Les produits seront présenter sous forme de tableaux depuis les quels je pourrais directement ajouter à mon panier mes produits.
+En tant qu'utilisateur je désir voir l'assortiment de produits que je peux commander. Afin d'être sur que le ou les produits que je veux son vendu par ce site. Les produits seront trié sur 4 pages différentes. J'aurais accès à ces pages grâce à des boutons sur la gauche de l'écran. Les produits seront présenter sous forme de tableaux depuis les quels je pourrais directement ajouter à mon panier mes produits. Chaque case du tableau contiendra, une photo du produit en question, son nom, son prix à la pièce. Lorsque je clique sur le produit il se rajoute à mon panier et je peux gérer en quel quantité grâce à une fenêtre pop-up.
 
 **ACCEPTATION**
 Etant donné que je veux voir des produits, je me rends sur la page dédié à cette effet.
-
+Etant donné que je veux commander un produit je clique dessus afin de l'ajouter au panier.
+Etant donné que je sais quelle quantité je désire j'ajuste lors de cet évènement.
 
 **TACHES TECHNIQUES**
 Mettre en place des photos qui permet à l'utilisateur de choisir ces produits ainsi que les visualiser.
