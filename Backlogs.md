@@ -1,30 +1,5 @@
 ## USER STORIES
-
-### **US1 Accueil**
-**DESCRIPTION**
-En tant qu'utilisateur je souhaite avoir accès à la page d'accueil afin de pouvoir voir les informations générale de la boulangerie ainsi que des potentielles actualités, tel qu'un changement d'horaire ou d'ajout de nouveaux produits
-
-**ACCEPTATION**
-Etant donné que je veux avoir des informations sur la boulangerie, en me connectant / ouvrant l'application j'arrive directement sur cette page.
-
-**TACHES TECHNIQUES**
-Mettre en place une page d'accueil regroupant les informations de la boulangerie. 
-
-
-Auteur : Servais Léon
-### **US2 Gamme**
-**DESCRIPTION**
-En tant qu'utilisateur je souhaite voir toute la gamme de la boulangerie avec des photos et une petites description. Afin d'avoir une vue d'ensemble des produits proposés par la boulangerie.
-
-**ACCEPTATION**
-Etant donné que je veux voir des produits, je me rends sur la page dédié à cette effet.
-
-**TACHES TECHNIQUES**
-Mettre en place des photos qui permet à l'utilisateur de choisir ces produits ainsi que les visualiser.
-
-
-Auteur : Servais Léon
-### **US3 Commande**
+### **US 1 Commande**
 **DESCRIPTION** 
 Lorsque je suis sur le site je vais sur la page commande grâce au bouton commande en haut à gauche de la page. Afin de pouvoir y passer ma commande.
 
@@ -39,6 +14,34 @@ Vérifier que les heures et jours choisit sont dans les horaires de la boulanger
 
 
 Auteur : Grégoire Antoine
+
+### **US2 Accueil**
+**DESCRIPTION**
+Lorsque je me rend sur le site, j'arrive sur une page d'acceuil afin d'être mit au courant de ce que fait ce site, qui est le gérant et quel est le but de celui-ci.
+**ACCEPTATION**
+Etant donné que je me suis rendu sur ce site j'arrive sur cette page d'acceuil.
+
+**TACHES TECHNIQUES**
+Mettre en place une page d'accueil regroupant les informations de la boulangerie. 
+
+
+Auteur : Grégoire Antoine
+
+### **US3 Gamme**
+**DESCRIPTION**
+En tant qu'utilisateur je désir voir l'assortiment de produits que je peux commander. Afin d'être sur que le ou les produits que je veux son vendu par ce site. Les produits seront présenter sous forme de tableaux depuis les quels je pourrais directement ajouter à mon panier mes produits.
+
+**ACCEPTATION**
+Etant donné que je veux voir des produits, je me rends sur la page dédié à cette effet.
+
+
+**TACHES TECHNIQUES**
+Mettre en place des photos qui permet à l'utilisateur de choisir ces produits ainsi que les visualiser.
+Mettre en place diverses pages divisée par types de produits (4 : Pains, patisseries, viennoiseries et sandwicherie
+
+
+Auteur : Grégoire Antoine 
+
 
 ### **US4 Vérification commande**
 **DESCRIPTION** 
@@ -109,17 +112,7 @@ Mettre en place une page de configuration du site via un mot de passe et un iden
 
 Auteur : Igor Vandervelden
 
-### **US8 Système de vérification des commandes fantômes (téléphone, bot)**
 
-**DESCRIPTION**
-En tant que boulanger je veux éviter des commandes fantômes. Afin de ne pas perdre de temps et d'argent.
-
-**ACCEPTATION**
-Etant donné que le boulanger veux que fabriquer ce qui est réelment demander.
-Etant donné que le boulanger ne veux pas gaspiller des ressources.
-
-**TACHES TECHNIQUES**
-Mettre en place des mécanismes de vérification si une commande est suspecte.
 
 
 
