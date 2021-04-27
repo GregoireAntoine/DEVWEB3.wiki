@@ -124,7 +124,7 @@ Cette page devra fournir un panel d'informations et d'options reprise ci-dessous
  
  * Visualiser l'ensemble des articles ainsi que leurs prix et photo.
 
- * Un bouton pour ajouter un article qui redirige sur une page sur laquelle devra figurer :
+ *>  Un bouton pour ajouter un article qui redirige sur une page sur laquelle devra figurer :
  ** Un champ pour le nom de l'article
  ** un champ pour son prix
  ** Un champ pour l'url de son image
