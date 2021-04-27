@@ -17,13 +17,13 @@ Auteur : Grégoire Antoine
 
 ### **US2 Accueil**
 **DESCRIPTION**
-Lorsque je me rend sur le site, j'arrive sur une page d'acceuil afin d'être mit au courant de ce que fait ce site, qui est le gérant et quel est le but de celui-ci.
+Lorsque je me rend sur le site, j'arrive sur une page d'acceuil afin d'être mit au courant de ce que fait ce site. Avec en premier un Rectangle qui affichera un message de bienvenue. Ensuite un deuxième rectangle qui décrit l'utilité de ce site. Et enfin en dessous un deuxième rectangle qui décris les conditions d'utilisations du site.
 
 **ACCEPTATION**
 Etant donné que je me suis rendu sur ce site j'arrive sur cette page d'acceuil.
 
 **TACHES TECHNIQUES**
-Mettre en place une page d'accueil regroupant les informations de la boulangerie. 
+Mettre en place une page d'accueil regroupant les informations de la boulangerie, le message de bien venu et les conditions d'utilisations.
 
 
 Auteur : Grégoire Antoine
