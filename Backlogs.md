@@ -113,7 +113,7 @@ Auteur : Vandervelden Igor
 
 ### **US7 Boulanger-Config**
 
-*En tant qu'admin je souhaite modifier mon site facilement via une page de configuration.
+ * En tant qu'admin je souhaite modifier mon site facilement via une page de configuration.
 
 **DESCRIPTION**
 Cette page devra fournir un panel d'informations et d'options reprise ci-dessous :
@@ -153,8 +153,3 @@ Cette page devra fournir un panel d'informations et d'options reprise ci-dessous
 **Cette User Story devra s'inspirer du design ci-dessous**
 
 Auteur : Igor Vandervelden
-
-
-
-
-Auteur : Cotton Victor
