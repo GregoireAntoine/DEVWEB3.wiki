@@ -83,36 +83,76 @@ Créer la table utilisateur sur la base de données
 Auteur : Victor COTTON
 
 ### **US6 Login**  
-En tant qu'utilisateur, je veux pouvoir me connecter sur mon compte client du site de la boulangerie. Afin d'avoir accès à l'intégralité du site.
+ * En tant qu'utilisateur, je veux pouvoir me connecter sur mon compte client du site de la boulangerie. Afin d'avoir accès à l'intégralité du site.
+
 **DESCRIPTION** 
 Sur cette page de connexion, il doit figurer un formulaire de connexion contenant ces différents champs :  
-Email - Mot de passe  
-En plus de ces chams à remplir, un bouton valider sera cliquable pour valider et se connecter au site web de la boulangerie.  
+ * Email
+ * Mot de passe  
+
+En plus de ces champs à remplir, un bouton valider sera cliquable pour valider et se connecter au site web de la boulangerie, il sera alors redirigé vers la page d'accueil où l'utilisateur sera connecté.  
+
+**Tips pour mener à bien le développement**
+ * Pour la connexion il faudra utiliser la librairie PassportJs : npm install passport
+
+ * Lorsqu’on appuie sur le bouton « Valider », celui-ci fera appel à des fonctions qui utilisent des requêtes POST de l’API
+
 
 **ACCEPTATION**
-Etant donné que j'ai rempli mes données de connection, je dois avoir accès au site web en étant connecté sur mon compte client.  
+ * Etant donné que j'ai rempli mes données de connexion, je dois avoir accès au site web en étant connecté sur mon compte client.
+ * Etant donné que j'ai mal remplis mes données de connexion, un message apparait en me disant que celles-ci ont mal été encodée tout en permettant de réessayer.  
 
 **TACHES TECHNIQUES**
 Créer le formulaire de connexion avec les différents champs  
 Créer les différentes routes sur l'API relative à une connexion sur site web. 
 
+**Cette User Story devra s'inspirer du design ci-dessous**
+
 
 Auteur : Vandervelden Igor
 
 ### **US7 Boulanger-Config**
+
+*En tant qu'admin je souhaite modifier mon site facilement via une page de configuration.
+
 **DESCRIPTION**
-En tant qu'admin je souhaite modifier mon site facilement via une page de configuration qui me permettra de voir l'ensemble de mes articles ainsi que leurs prix et photo. Via cette page je dois pouvoir supprimer, ajouter et modifier mes articles. Afin de pouvoir modifier le prix et les produits et d'en ajouter ou supprimer, je dois avoir une page dédiée à cet effet.
+Cette page devra fournir un panel d'informations et d'options reprise ci-dessous :
+ 
+ * Visualiser l'ensemble des articles ainsi que leurs prix et photo.
+
+ * Un bouton pour ajouter un article qui redirige sur une page sur laquelle devra figurer :
+ ** Un champ pour le nom de l'article
+ ** un champ pour son prix
+ ** Un champ pour l'url de son image
+
+ * Un bouton "modifier" en dessous de chaque article qui redirige sur une page sur laquelle devra figurer :
+ ** Un champ pour le  nouveau nom de l'article
+ ** un champ pour son nouveau prix
+ ** Un champ pour la novelle url de son image
+
+ * Un bouton "supprimer" en dessous de chaque article qui permettra de supprimer celui-ci
+
+**Tips pour mener à bien le développement**
+
+ * L'ajout de produit fera appel à des fonctions qui utilisent des requêtes POST de l’API
+ * La modification de produit fera appel à des fonctions qui utilisent des requêtes PATCH de l’API
+ * La suppression de produit fera appel à des fonctions qui utilisent des requêtes PATCH de l’API
 
 **ACCEPTATION**
-Etant donné que je veux changer des données je dois me login en tant qu'admin sur mon site.
+ * Etant donné que je veux changer des données je dois me login en tant qu'admin sur mon site.
+ * Etant donné que je veux ajouter des produits sur mon site, une page permettant de le faire dois y figurer
+ * Etant donné que je veux modifier des produits sur mon site, un bouton et une page le permettant dois y figurer
+ * Etant donné que je veux supprimer des produits sur mon site, un bouton le permettant dois figurer en dessous des articles
+
 
 **TACHES TECHNIQUES**
-Mettre en place une page de configuration du site via un mot de passe et un identifiant sécurisé.
+ * Créer le formulaire de modification de produits 
+ * Créer le formulaire d'ajout de produits 
+ * Créer les différentes routes sur l'API relative à la suppression, modification et ajout de produits.
 
-
+**Cette User Story devra s'inspirer du design ci-dessous**
 
 Auteur : Igor Vandervelden
-
 
 
 
