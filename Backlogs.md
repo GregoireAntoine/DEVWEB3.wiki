@@ -47,7 +47,8 @@ Auteur : Grégoire Antoine
 
 ### **US4 Vérification commande**
 **DESCRIPTION** 
-Lorsque que je suis sur la page d'acceuil, je peux cliquer sur le bouton "mes commandes", afin de voir et vérifier ma commande ainsi que d'avoir accès à mes commandes précédentes. 
+Lorsque que je suis sur la page d'acceuil, je peux cliquer sur le bouton "mes commandes", afin de voir et vérifier ma commande ainsi que d'avoir accès à mes commandes précédentes.
+ 
 **ACCEPTATION**
 Etant donné que j'ai commandé des produits je veux vérifier ma commande, je me rends sur la page dédié à cette effet.
 Etant donné que je suis logé sur le site j'ai accès à cette page.
