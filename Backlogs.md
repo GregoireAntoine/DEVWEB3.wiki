@@ -1,19 +1,28 @@
 ## USER STORIES
-### **US 1 Commande**
-**DESCRIPTION** 
-Lorsque je suis sur la page d'acceuil je peux voir un bouton dans la bannière ("COMMANDER"). Lorsque je clique sur celui-ci je suis redirigé vers la page conenant la gamme de produit proposée par la boulangerie(US3). Afin de pouvoir y passer ma commande.
+### **US 1 Commande**  
+**PREREQUIS**  
+Avoir la liste des produits vendus par la boulangerie. 
 
-**ACCEPTATION**
+**DESCRIPTION**  
+Lorsque je désire passer une commande, il me suffit de cliquer sur le bouton COMMANDE. Celui-ci me renvoie vers la liste des produits vendus par la boulangerie. Je peux y choisir les produits et leurs quantités et ainsi passer une réservation auprès de la boulangerie.
+
+**ACCEPTATION**  
 Etant donné que je veux commander des produits, je me rends sur la page dédié à cette effet en cliquant sur le bouton COMMANDER.
-Etant donné que je suis logé sur le site j'ai accès à cette page.
+Que je sois inscris ou non sur la site de la boulangerie, je dois pouvoir passer une commande.  
+Lorsque je clique sur un produit de la liste, je veux voir le descriptif du produit, son prix, choisir sa quantité.  
+Le résumé de la commande devra contenir les articles, leur quantités ainsi que leur prix unitaire et total.  
+Il faut aussi avoir la possibilité de modifier sa commande dans l'onglet panier, qui résume celle-ci.  
+Je dois pouvoir choisir une heure pour la réception de la commande. Cette heure se choisit dans l'onglet panier, lors de la finalisation de la commande.
+Une fois ma commande effectuée, je veux recevoir une confirmation (textuelles mais dans l'idéal par mail).  
+(+) Si je me déconnecte/actualise le site internet, je veux pouvoir récupérer ma commande en cours.
 
-**TACHES TECHNIQUES**
+**TACHES TECHNIQUES**  
 Mettre en place une liste qui permet à l'utilisateur de choisir ces produits ainsi que les quantités.
 Mettre en place un système de vision de l'intérieur du panier.
 Vérifier que les heures et jours choisit sont dans les horaires de la boulangerie.
 Mettre en place le bouton qui dirige vers cette page.
 
-Auteur : Grégoire Antoine
+Auteur : Grégoire Antoine/ Cotton Victor
 
 ### **US2 Accueil**
 **DESCRIPTION**
