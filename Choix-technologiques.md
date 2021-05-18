@@ -1,25 +1,10 @@
 ## Front-end: 
 ### React
-Nous utiliserons dans le cadre ce projet React qui s’appuie sur une très importante communauté Open Source, ce qui est primordiale lors du développement de notre application.
-Avec cette bibliothèque il est possible de développer en JavaScript classique, ce qui nous laisse une plus grande liberté lors du développement. A savoir que nous maitrisons aisément le Javascript.
-Nous utiliserons aussi Flux et Redux afin de compléter au mieux React pour faire de celui-ci un réel framework.
+Nous utiliserons dans le cadre ce projet React qui est une bibliothèque d'interface utilisateur. 
 
+Architecture : 
+React n'applique pas une structure de projet spécifique, on peut commencer à utiliser React avec seulement quelques lignes de code. React peut être utilisé comme bibliothèque d'interface utilisateur pour rendre des éléments, sans appliquer une structure de projet spécifique, et c'est pourquoi ce n'est pas strictement un cadre.
 
-De plus, React est beaucoup plus facile qu’Angular, et n’agit que très peu sur le DOM car il utilise une DOM virtuel.
-
-
-Concernant le développement web, le framework ReactJS sera utilisé. 
-Lors d'un sondage,  React est couramment utilisé par 53 % des sondés, tandis que 32 % prévoient d'en apprendre le fonctionnement. Angular est mis en œuvre par 30 % des sondés, et 10 % comptent l'essayer. 
-
-Les avantages de React sont multiples. La rapidité du rendu fait partie des fonctionnalités-phares de React et lui donne un avantage certain sur Angular. Cette technologie embarque des méthodes de réduction du nombre d'opérations sur le DOM, ainsi que d'optimisation et d'accélération du processus de mise à jour. Le DOM (Document Object Model) est d'une grande utilité en cas de gestion de grosses bases de données. Le JSX est une syntaxe JS qui autorise les citations en HTML et l'utilisation du balisage HTML lors du rendu des sous-composants. 
-
-Il favorise l'élaboration d'un code lisible par la machine et offre la possibilité de constituer des composants en un seul fichier vérifié au moment de la compilation. ReactJS produit du code « propre » (simple à lire), sa lecture permet de déterminer immédiatement quelles sont les fonctionnalités de votre application. Ce qui est essentiel pour la maintenance et l’expansion de votre projet dans le temps. 
-
-ReactJS à pris le concept de Shadow DOM et du framework PolymerJS et l’a poussé à un niveau supérieur. React.js n’utilise pas Shadow DOM – à la place il vous donne l’habilité de créer vos propre composant que vous pourrez réutiliser plus tard, combiner, et/ou inclure dans le cœur de votre contenu. Cette fonctionnalité à elle seule est un gage de productivité de par la facilité à définir et manipuler vos propres composants. C’est LA fonctionnalité qui fait la différence par rapport aux autres frameworks. Grâce à l’utilisation d’un serveur Node, le code va pouvoir être généré côté client ET côté serveur (un peu comme du PHP donc… tout en gardant les avantages du Javascript !) à la différence des autres frameworks JS traditionnels (Backbone.js, AngularJS, Ember.js, etc.) qui de manière native exécutent le code seulement côté client (dans le navigateur). Jusqu’à présent il était obligatoire de faire passer un bot (service gratuit ou payant) pour qu’il crée des fichiers HTML référençables.
-
-Nous pouvons également très facilement voir que React est très demandé par les entreprises tout comme Angular tandis que vue ne l'est quasiment pas.
-
-Angular est aussi selon plusieurs sources, plus difficile à appréhender au début. Alors que React lui dans un premier temps est beaucoup plus simple à la compréhension.
 
 ### Bootstrap  
 Le framework Bootstrap est donc un ensemble de fichiers CSS et JavaScript qui contiennent des règles prédéfinies et qui définissent des composants. Ces ensembles de règles sont enfermés dans des classes et nous n’aurons donc qu’à utiliser les classes qui nous intéressent afin d’appliquer un ensemble de styles à tel ou tel élément HTML. 
