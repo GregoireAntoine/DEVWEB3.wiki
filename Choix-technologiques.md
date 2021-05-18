@@ -33,8 +33,8 @@ Bootstrap utilise également des fichiers JavaScript et notamment des librairies
 
 
 Le choix de Bootstrap nous a semblé le plus judicieux pour plusieurs raisons.  
-Tout d'abord, pour son système de grille qui nous permettra de développer notre site web pour n'importe quel type d'écran.
-De plus, il nous propose une très grande collection de composants.
+Tout d'abord, pour son système de grille qui nous permettra de développer notre site web pour n'importe quel type d'écran. Bootstrap est utilisé sur 7 sites webs sur 10 ce qui nous procure une certaines sensation de confiance à son égard.
+De plus, il nous propose une très grande collection de composants. Son utilisations nous permet de gagner un temps considérable par rapport à l'utilisation du css simple.
 Enfin, possède une très grande communauté sur qui nous pourront compter pour avoir de l’aide ou plus encore réutiliser les composants de la communauté.
 
 Il fait gagner un temps considérable de boulot mais en utilisant bootstrap , oui , tout les sites ce ressemble mais il ne n'empeche pas de rajouter son propre css. Il comporte une très grande collection de composants.  C'est aussi un frameworks appartenant à une grande société ( Twitter)  ce qui confère une certaine sécurités quant à son utilisations, son développement et sa longévité. 
@@ -44,6 +44,8 @@ Il y a néanmoins quelques désavantages comme le fait qu'il soit assez assez lo
 Il nécessite de le surcoucher pour ne pas que notre site ne soit exactement le même que des centaines ou milliers d'autres sites.il est vrai qu’une personne maîtrisant parfaitement Bootstrap va pouvoir réaliser des design complexes très rapidement, il faut prévoir un certain coût d’apprentissage pour un néophyte pour pouvoir utiliser toute la puissance de Bootstrap et pour l’utiliser convenablement.
 
 Comparé à Angular et react, bootstrap nous permet de pousser beaucoup plus loin le design de notre site de manière plutôt simple étant donné que nous utilisons déjà les librairies de base que nous n'aurons qu'à upgrade le moment voulue pour rendre notre site au design unique.
+
+La combinaison de Bootstrap et de React nous permet une fois l'outil parfaitement maitrisé, d'effectuer des tâches simples beaucoup plus rapidement qu'avec de simples langages. 
 ***
 
 
