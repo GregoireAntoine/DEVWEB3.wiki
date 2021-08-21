@@ -1,13 +1,11 @@
 ## Front-end: 
 ### React
-Nous utiliserons dans le cadre ce projet React qui est une bibliothèque d'interface utilisateur. 
+Nous utiliserons dans le cadre ce projet React qui est une bibliothèque Javascript, ouverte par Facebook en 2013 qui est utilisée pour la création d'énorme application web.
 
 Architecture : 
 
 React n'applique pas une structure de projet spécifique, on peut commencer à utiliser React avec seulement quelques lignes de code. React peut être utilisé comme bibliothèque d'interface utilisateur pour rendre des éléments, sans appliquer une structure de projet spécifique, et c'est pourquoi ce n'est pas strictement un cadre. React est basé sur JavaScript, mais il est principalement combiné avec JSX (JavaScript XML), une extension de syntaxe qui nous permet de créer des éléments contenant du HTML et du JavaScript en même temps. Tout ce que nous faisons avec JSX peut également être créé avec l'API JavaScript React, mais nous préférons JSX car il est plus intuitif.
 
-
-Chaque composant dans Angular contient un modèle, une classe qui définit la logique de l'application et des métadonnées (décorateurs). Les métadonnées d'un composant indiquent à Angular où trouver les blocs de construction dont il a besoin pour créer et présenter sa vue.
 
 Popularité  : 
 
