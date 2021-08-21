@@ -24,6 +24,36 @@ Comme dans le cas de  React, il existe de nombreux composants prêts à l'emploi
 
 Nous pouvons voir que Angular et React sont semblable en beaucoup de points. Nous avons donc défini notre choix de technologie par d'autres facteurs, tels que nos connaissances en amont du projet concernant chacuns de ces langages. Mais aussi nous savions que React prend en charge le rendu côté serveur avec le package officiel ReactDOMServer . Et que pour la virtualisation, nous pouvions utiliser un outil populaire appelé React Virtualized .
 
+Cepandant chacunes de ces 2 technologies présente des avantages et des inconvénients distincts.
+
+### React 
+Avantages:
+
+* Facile à apprendre, en raison de sa simplicité en ce qui concerne la syntaxe
+* Haut niveau de flexibilité et de réactivité
+* DOM virtuel (modèle d’objet de document)
+* Combiné avec ES6 / 7, ReactJS peut travailler avec la charge élevée d’une manière facile.
+* Librairie JavaScript 100% open source (reçoit beaucoup de mises à jour et d’améliorations quotidiennes)
+* La migration entre les versions est généralement très facile, avec « codemods », fournit par Google, pour automatiser une grande partie du processus.
+
+Inconvénients : 
+* Manque de documentation officielle – le développement ultrarapide de ReactJS ne laisse aucune place à la documentation appropriée
+* React est unopinionated, ce qui signifie que les développeurs ont parfois trop de choix.
+* Long à maîtriser, ReactJS nécessite une connaissance approfondie de la façon d’intégrer l’interface utilisateur dans le framework MVC.
+
+### Angular
+
+Avantages : 
+* Nouvelles fonctionnalités améliorées telles que RXJS, compilation plus rapide (en moins de 3 secondes)
+* Documentation détaillée
+* Liaison de données bidirectionnelle qui minimise les risques d’erreurs possibles
+* MVVM (Model-View-ViewModel) qui permet aux développeurs de travailler séparément sur la même section de l’application en utilisant le même ensemble de données
+* Injection de dépendance des fonctionnalités liées aux composants avec modules et modularité en général
+* Même si ce framework peut être difficile à apprendre. Il dispose d’une grande communauté qui fournit une quantité de formations et de discussions suffisantes pour se lancer dans l’utilisation d’AngularJS sans être bloqué.
+
+Inconvénients : 
+* Les problèmes de migration qui peuvent apparaître lors du passage de l’ancienne version aux plus récentes
+* Les applications dynamiques n’ont pas toujours été aussi performantes. Les single-page application complexes pouvaient être à la traîne et peu pratiques à utiliser en raison de leurs tailles.
 
 ||Angular|React|
 | -------------| -------------| -------------|
