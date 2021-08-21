@@ -1,6 +1,6 @@
 ## Front-end: 
 ### React
-Nous utiliserons dans le cadre ce projet React qui est une bibliothèque Javascript, ouverte par Facebook en 2013 qui est utilisée pour la création d'énorme application web.
+Nous utiliserons dans le cadre ce projet React qui est une bibliothèque Javascript, technologie ouverte par Facebook en 2013 qui est utilisée pour la création d'énorme application web.
 
 Architecture : 
 
@@ -22,8 +22,16 @@ En raison de la popularité de React, trouver des composants d'entrée et des é
 
 Comme dans le cas de  React, il existe de nombreux composants prêts à l'emploi que l'on peut importer dans nos projets. Ce qui est légèrement différent avec Angular, c'est qu'il existe de nombreux composants officiels dans le projet Angular Material . Il s'agit d'un projet officiel de Google qui propose des composants de conception de matériaux pour les applications angulaires.
 
-Nous pouvons voir que Angular et React sont semblable en beaucoup de points. Nous avons donc défini notre choix de technologie par d'autres facteurs, tels que nos connaissance en amont du projet concernant chacuns de ces langages. Mais aussi nous savions que React prend en charge le rendu côté serveur avec le package officiel ReactDOMServer . Et que pour la virtualisation, nouos pouvions utiliser un outil populaire appelé React Virtualized .
+Nous pouvons voir que Angular et React sont semblable en beaucoup de points. Nous avons donc défini notre choix de technologie par d'autres facteurs, tels que nos connaissances en amont du projet concernant chacuns de ces langages. Mais aussi nous savions que React prend en charge le rendu côté serveur avec le package officiel ReactDOMServer . Et que pour la virtualisation, nous pouvions utiliser un outil populaire appelé React Virtualized .
 
+
+||Angular|React|
+| -------------| -------------| -------------|
+|Performance|Moyen|Haute|
+|Apprentissage| Difficile|Moyen|
+|Disponibilité des developpeurs|Haute|Haute|
+|Communauté|Grande| Très grande|
+|Acceptation et confiance|Haute|très Haute|
 ### Bootstrap  
 Le framework Bootstrap est donc un ensemble de fichiers CSS et JavaScript qui contiennent des règles prédéfinies et qui définissent des composants. Ces ensembles de règles sont enfermés dans des classes et nous n’aurons donc qu’à utiliser les classes qui nous intéressent afin d’appliquer un ensemble de styles à tel ou tel élément HTML. 
 
