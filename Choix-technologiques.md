@@ -87,31 +87,43 @@ La combinaison de Bootstrap et de React nous permet une fois l'outil parfaitemen
 
 ## Back-End:
 ### Node.js  
+Node.js est une plateforme logicielle libre en JavaScript intégrant un serveur HTTP. Son fonctionnement est basé sur une boucle événementielle lui permettant de supporter de fortes montées en charge.
+
 Node.js nous permet de faire du Full-Stack en JavaScript.
 
 Le gestionnaire de paquets npm est très facile d'utilisation et très bien fourni. La communauté est très active donc ça permet de trouver rapidement des solutions aux problèmes rencontrés.
 
 En pratique, vous étiez obligé d'avoir deux équipes de développeurs, une pour le frontend et une autre pour le backend. Avec la popularité croissante de Node.js, le mythe du développeur fullstack est devenu réalité. Contrairement à d'autre langage, sachant que nous travaillons déjà avec des outils js, qui ne nous permettent pas de faire facilement du développement fullstack pour chacun des membres du groupe. Si nous avions choisi Django je pense qu'il nous aurait été plus difficile de réaliser le back-end étant donné que Django fonctionne en python langage que nous métrisons peu ou même pas du tout. Donc l'utilisation de Django nous aurait encore un peu plus ralenti dans la réalisation de notre site.
 
-  Aujourd'hui, il est possible de coder les deux parties d'une application web en JavaScript par le biais de différents frameworks. C'est un gain de temps pour le développeur et une économie d'argent pour l'entreprise. Node.js est une plateforme logicielle libre en JavaScript intégrant un serveur HTTP. Son fonctionnement est basé sur une boucle événementielle lui permettant de supporter de fortes montées en charge. L’utilisation de Node.js en tant que serveur web permet de traiter un gros volume de requêtes simultanément de manière efficace. Cette performance élevée s’explique par une conception asynchrone (modèle non bloquant) permettant d’éviter les attentes. Ainsi, plusieurs requêtes peuvent être lancées en parallèle. Les résultats sont traités au fil de l'eau. Node.js rassemble une grande communauté de développeurs passionnés. 
+  Aujourd'hui, il est possible de coder les deux parties d'une application web en JavaScript par le biais de différents frameworks. C'est un gain de temps pour le développeur et une économie d'argent pour l'entreprise.  L’utilisation de Node.js en tant que serveur web permet de traiter un gros volume de requêtes simultanément de manière efficace. Cette performance élevée s’explique par une conception asynchrone (modèle non bloquant) permettant d’éviter les attentes. Ainsi, plusieurs requêtes peuvent être lancées en parallèle. Les résultats sont traités au fil de l'eau. Ce qui nous permet d'assurer si le client le désir une évolution correcte de son site web. 
+
+Node.js rassemble une grande communauté de développeurs passionnés. Ce qui en cas de bloquage nous donne l'assurance de trouver des réponses à nos questions.
+
+Il faut aussi se rendre à l'évidence que au jour d'aujourd'hui, javascript prend une place très importante dans le monde de la programmation et que par conséquent, développer comme ici un nouveaux en utilisant cette technologie ne peut être que bénéfique pour son évolution futur.
 
 Il existe des Mooc, des webinaires ou des cours en ligne pour apprendre à utiliser Node.js. Les articles spécialisés et les événements permettent de partager les avancées de Node.js. Des Meetups, des conférences ou des formations sont accessibles dans toutes les grandes villes. Node.js c'est avant tout du JavaScript, et du JS il y en a partout. Node.js n’est plus la petite dernière des technologies. C'est une technologie utilisée et éprouvée par les géants du web : Netflix, Trello, PayPal, LinkedIn, Walmart, Uber, Medium, Groupon, Ebay ou la NASA. Le fait que ces grandes entreprises utilisent Node.js nous confère une certaine sensation de confiance vis à vis de ce framework.
 
 
 ### MariaDB  
 
+L'histoire de mariadb commence avec un fork de mysql lorsque ce dernier était désiré de la grande société Oracle. Un éditeur très controversé dans la communauté open source.
+
+Mariadb a tris objectifs précis : 
+
+* garder les talents de MySQL sous un même toit 
+* promouvoir la poursuite du développement communautaire
+* garantir qu’il existe toujours une version libre de MySQL
 
 MariaDB est open source et possède une grande communauté, ce qui est pratique pour faire des recherches. C'est également pratique pour nous car nous sommes habitués à utiliser MySQL et MariaDB est très ressemblant (MariaDB est un fork de MySQL).
 
-Maria DB possède une très grande équipe, et avec tant d’ingénieurs à plein temps travaillant 24 heures sur 24 pour développer de nouvelles fonctionnalités de qualité supérieure, nous avons déjà quelques points de divergence avec MySQL qui n'évolue pas aussi vite. MariaDB, d’autre part, rattrape généralement son retard lorsqu’il s’agit d’ajouter des fonctionnalités, mais ce n’est pas toujours immédiat et il n’y a aucune garantie.
+MariaDB ressemble ne beaucoup de points techniques à mysql évidemment mais un point en particulier nous pousse à choisir mariadb, c'est ça licence GPL. Cette licence nous donne la certitude que cette technologie restera accessible gratuitement contrairement à mysql.
 
+Au point de vue de la sécurité, MariaDB offre des fonctions de cryptage nettement plus sophistiquées. Ca utilise les clés de cryptage par code tournant (Rolling Encryption Keys), MariaDB propose également une fonctionnalité qui vous permet de définir une date d’expiration de la clé de cryptage.
 
-Cela dit, il existe de nombreux scénarios dans lesquels MariaDB offre des performances améliorées. Ajoutez à cela des correctifs et des mises à jour plus agiles, un avenir open source plus stable, et un peu plus d’optimisme et vous verrez pourquoi mais nous utilisons MariaDB dans le cadre de notre projet, la pile de serveurs basée sur les performances. Voici une petite liste de quelques des avantages de mariedb : 
-Mode DEBUG amélioré,
-Moteur ARIA amélioré pour les requêtes complexes, le moteur privilégiant le stockage des tables temporaires dans la mémoire plutôt que sur disque.
-Réorganisation et optimisations des jeux de tests.
+Contrairement à mysql mariadb propose un contrôle d’accès basés sur le rôle
+Nous pouvons dire avec certitude que mariadb contrairement à mysql et mongodb utilise pour le moment plus de technologie tels que Aria, CONNECT, Sequuence et TokuDB et est vouez à un avenir plus solide que les deux solutions citées précédemment car les developpeurs aujourd'hui aiment les outils open source, c'est une sorte d'assurance qualité mais aussi le fait d'utiliser un nombre incalculable de technologies supplémentaire lui confère une place très sérieuse dans les années à venir et donc nous trouvons important de ce familiarisé avec des technologies qui l'ont pense, seront les technologies par défaut de demain.
 
-Nous pouvons dire avec certitude que mariadb contrairement à mysql et mongodb utilise pour le moment plus de technologie et est vouez à un avenir plus solide que les deux solutions citées précédemment car les developpeurs aujourd'hui aiment les outils open source, c'est une sorte d'assurance qualité mais aussi le fait d'utiliser un nombre incalculable de technologies supplémentaire lui confère une place très sérieuse dans les années à venir et donc nous trouvons important de ce familiarisé avec des technologies qui l'ont pense, seront les technologies par défaut de demain.
+Enfin il ne faut pas oublier que mariadb est une alternative très sérieuse à mysql car depuis fin 2012, MariaDB a remplacé MySQL en tant qu’installation standard sur diverses distributions Linux - notamment Fedora, CentOS, openSUSE, ArchSUS, Debian et Red Hat Enterprise Linux. Parmi les autres applications et services Web phares qui s’appuient sur MariaDB, on peut citer Google, Mozilla, la Wikimedia Foundation et TeamSpeak.
 
 ## _**Sequelize :**_ 
 Est un ORM bien connu et basé sur la promesse pour Node.js. avec une grande variété de fonctionnalités. Il prend en charge une grande variété de dialectes, y compris; PostgreSQL, MySQL, SQLite, MSSQL et MariaDB.
