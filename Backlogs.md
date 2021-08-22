@@ -33,6 +33,7 @@ Cette page devra fournir un panel d'informations et d'options reprise ci-dessous
  * Visualiser l'ensemble des informations concernant le site.
      1. Le but du site web
      2. Ces avantages
+     3. Quelques produits phares.
  * Visualiser l'ensemble des informations concernant la boulangerie.
 
  * Un bouton "compris" en dessous de la page qui permettra à l'utilisateur d'accéder aux produits.
