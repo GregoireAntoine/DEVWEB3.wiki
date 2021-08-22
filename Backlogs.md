@@ -25,7 +25,18 @@ Mettre en place le bouton qui dirige vers cette page.
 Auteur : Grégoire Antoine/ Cotton Victor
 
 ### **US2 Accueil**
+En tant qu'utilisateur du site web je désir être au courant du fonctionnement de celui-ci, ainsi que de son but mais aussi de diverses informations générales sur la boulangerie.
+
 **DESCRIPTION**
+Cette page devra fournir un panel d'informations et d'options reprise ci-dessous :
+ 
+ * Visualiser l'ensemble des informations concernant le site.
+     1. Le but du site web
+     2. Ces avantages
+ * Visualiser l'ensemble des informations concernant la boulangerie.
+
+ * Un bouton "compris" en dessous de la page qui permettra à l'utilisateur d'accéder aux produits.
+
 Lorsque je me rend sur le site, j'arrive sur une page d'acceuil afin d'être mit au courant de ce que fait ce site. Avec en premier un Rectangle qui affichera un message de bienvenue. Ensuite un deuxième rectangle qui décrit l'utilité de ce site. Et enfin en dessous un deuxième rectangle qui décris les conditions d'utilisations du site.
 
 **ACCEPTATION**
@@ -39,6 +50,9 @@ Auteur : Grégoire Antoine
 
 ### **US3 Gamme**
 **DESCRIPTION**
+
+
+
 En tant qu'utilisateur je désir voir l'assortiment de produits que je peux commander. Afin d'être sur que le ou les produits que je veux son vendu par ce site. Les produits seront trié sur 4 pages différentes. J'aurais accès à ces pages grâce à des boutons sur la gauche de l'écran. Les produits seront présenter sous forme de tableaux depuis les quels je pourrais directement ajouter à mon panier mes produits. Chaque case du tableau contiendra, une photo du produit en question, son nom, son prix à la pièce. Lorsque je clique sur le produit il se rajoute à mon panier et je peux gérer en quel quantité grâce à une fenêtre pop-up.
 
 **ACCEPTATION**
