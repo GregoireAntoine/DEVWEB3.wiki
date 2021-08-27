@@ -25,7 +25,7 @@ Mettre en place le bouton qui dirige vers cette page.
 Auteur : Grégoire Antoine/ Cotton Victor
 
 ### **US2 Accueil**
-En tant qu'utilisateur du site web je désir lorsque j'arrive sur le site être tout de suite au courant du fonctionnement de celui-ci, ainsi que de son but mais aussi de diverses informations générales sur la boulangerie.
+En tant qu'utilisateur du site web je désir lorsque j'arrive sur le site être tout de suite au courant du fonctionnement de celui-ci, ainsi que de son but mais aussi de diverses informations générales sur la boulangerie et ces produits.
 
 **DESCRIPTION**
 Cette page devra fournir un panel d'informations et d'options reprise ci-dessous :
