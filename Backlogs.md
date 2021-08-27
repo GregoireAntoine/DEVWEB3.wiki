@@ -49,20 +49,24 @@ Etant donné que je me suis rendu sur ce site j'arrive en premier lieu sur cette
 Auteur : Grégoire Antoine
 
 ### **US3 Gamme**
+
+
+En tant qu'utilisateur je désir voir l'assortiment de produits que je peux commander à la boulangerie.
 **DESCRIPTION**
-
-
-
-En tant qu'utilisateur je désir voir l'assortiment de produits que je peux commander. Afin d'être sur que le ou les produits que je veux son vendu par ce site. Les produits seront trié sur 4 pages différentes. J'aurais accès à ces pages grâce à des boutons sur la gauche de l'écran. Les produits seront présenter sous forme de tableaux depuis les quels je pourrais directement ajouter à mon panier mes produits. Chaque case du tableau contiendra, une photo du produit en question, son nom, son prix à la pièce. Lorsque je clique sur le produit il se rajoute à mon panier et je peux gérer en quel quantité grâce à une fenêtre pop-up.
+ Cette page devra fournir à l'utilisateur tous les renseignements à propos des produits vendus. Et devra offrir à l'utilisateur la possibilité d'ajouter les produits qu'ils désir à son panier.
+*  Visualiser l'ensemble des articles ainsi que leurs prix et photo.
+* Un bouton permettant d'ajouter un produit à son panier
+* Des boutons permettant de modifier les produits trier par leurs nature (Patisserie, Viennoiserie, Pains, Sandwichs).
 
 **ACCEPTATION**
-Etant donné que je veux voir des produits, je me rends sur la page dédié à cette effet.
-Etant donné que je veux commander un produit je clique dessus afin de l'ajouter au panier.
-Etant donné que je sais quelle quantité je désire j'ajuste lors de cet évènement.
+* Etant donné que je veux me renseigner sur les produits proposés par la boulangerie, je dois me rendre sur la page comportant ces informations.
+* Etant donné que je veux commander un produit je clique dessus afin de l'ajouter au panier.
+* Etant donné que je sais quelle quantité je désire j'ajuste lors de cet évènement.
 
 **TACHES TECHNIQUES**
-Mettre en place des photos qui permet à l'utilisateur de choisir ces produits ainsi que les visualiser.
-Mettre en place diverses pages divisée par types de produits (4 : Pains, patisseries, viennoiseries et sandwicherie
+* Mettre en place une table dans ma base de donnée qui contiendra toutes les informations (id, nom, photo, description et prix)
+* Mettre en place une route dans l'API qui permettra de récupérer tous les éléments de cette table.
+* Mettre en place des pages qui permettrons d'afficher tous les produits séparément suivant leurs nature.
 
 
 Auteur : Grégoire Antoine 
