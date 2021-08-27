@@ -104,31 +104,20 @@ Il faut aussi se rendre à l'évidence que au jour d'aujourd'hui, javascript pre
 Il existe des Mooc, des webinaires ou des cours en ligne pour apprendre à utiliser Node.js. Les articles spécialisés et les événements permettent de partager les avancées de Node.js. Des Meetups, des conférences ou des formations sont accessibles dans toutes les grandes villes. Node.js c'est avant tout du JavaScript, et du JS il y en a partout. Node.js n’est plus la petite dernière des technologies. C'est une technologie utilisée et éprouvée par les géants du web : Netflix, Trello, PayPal, LinkedIn, Walmart, Uber, Medium, Groupon, Ebay ou la NASA. Le fait que ces grandes entreprises utilisent Node.js nous confère une certaine sensation de confiance vis à vis de ce framework.
 
 
-### MariaDB  
+### MySQL
 
-L'histoire de mariadb commence avec un fork de mysql lorsque ce dernier était désiré de la grande société Oracle. Un éditeur très controversé dans la communauté open source.
+MySQL est un système de gestion de bases de données relationnelles. Il est distribué sous une double licence GPL et propriétaire. MySQL est utilisé depuis très longtemps ce qui permet d'éviter les "problèmes de jeunesses". De plus le serveur MySQL est très rapide ce qui permet d'assurer un confort d'utilisation. MySQL est beaucoup plus simple à utiliser que la plupart des serveurs de bases de données commerciaux. Sans compter sur la documentation plus que riche présente sur le net.
 
-Mariadb a tris objectifs précis : 
+Aussi MySQL est utiliser par des monstres du web tels que Google, Facebook et Yahoo! ce qui nous permet une certaine assurance quant à son utilisation.
 
-* garder les talents de MySQL sous un même toit 
-* promouvoir la poursuite du développement communautaire
-* garantir qu’il existe toujours une version libre de MySQL
+MySQL est gratuit à des fins non commercial. Même si la licence venait à venir complètement payante. Il nous faudrait débourser 200$. 
 
-MariaDB est open source et possède une grande communauté, ce qui est pratique pour faire des recherches. C'est également pratique pour nous car nous sommes habitués à utiliser MySQL et MariaDB est très ressemblant (MariaDB est un fork de MySQL).
+La documentation de Node.js nous recommande fortement d'utiliser MySQL. En effet NodeJS permette d'établir une connexion grâce à express.js avec une base de données MySQL et d'exécuter des requêtes. Ce qui, en sachant que nous voulons faire du full stack javascript nos oblige en quelque sorte à utiliser MySQL.
 
-MariaDB ressemble ne beaucoup de points techniques à mysql évidemment mais un point en particulier nous pousse à choisir mariadb, c'est ça licence GPL. Cette licence nous donne la certitude que cette technologie restera accessible gratuitement contrairement à mysql.
+De plus tout comme ces concurrents mariabd et mongodb, mysql est opensource mais quand même sous licence de Oracle.
 
-Au point de vue de la sécurité, MariaDB offre des fonctions de cryptage nettement plus sophistiquées. Ca utilise les clés de cryptage par code tournant (Rolling Encryption Keys), MariaDB propose également une fonctionnalité qui vous permet de définir une date d’expiration de la clé de cryptage.
+Enfin Mysql conffert une plus grande sécurité que ces adversaires. 
 
-Contrairement à mysql mariadb propose un contrôle d’accès basés sur le rôle
-Nous pouvons dire avec certitude que mariadb contrairement à mysql et mongodb utilise pour le moment plus de technologie tels que Aria, CONNECT, Sequuence et TokuDB et est vouez à un avenir plus solide que les deux solutions citées précédemment car les developpeurs aujourd'hui aiment les outils open source, c'est une sorte d'assurance qualité mais aussi le fait d'utiliser un nombre incalculable de technologies supplémentaire lui confère une place très sérieuse dans les années à venir et donc nous trouvons important de ce familiarisé avec des technologies qui l'ont pense, seront les technologies par défaut de demain.
-
-Enfin il ne faut pas oublier que mariadb est une alternative très sérieuse à mysql car depuis fin 2012, MariaDB a remplacé MySQL en tant qu’installation standard sur diverses distributions Linux - notamment Fedora, CentOS, openSUSE, ArchSUS, Debian et Red Hat Enterprise Linux. Parmi les autres applications et services Web phares qui s’appuient sur MariaDB, on peut citer Google, Mozilla, la Wikimedia Foundation et TeamSpeak.
-
-## _**Sequelize :**_ 
-Est un ORM bien connu et basé sur la promesse pour Node.js. avec une grande variété de fonctionnalités. Il prend en charge une grande variété de dialectes, y compris; PostgreSQL, MySQL, SQLite, MSSQL et MariaDB.
-
-Il dispose d'une documentation décente et facilement navigable et d'une multitude de tutoriels et de guides. C'est aussi un ORM très stable et très apprécié. Parmi ses avantages, il permet une meilleure gestion des exceptions ou des résultats inattendus, et dispose également d'un middleware qui permet des messages d'erreur personnalisés pour chaque champ.
 
 ## _**PassportJS :**_
 Passport est un middleware d'authentification pour Node.js. Extrêmement flexible et modulaire, Passport peut être intégré discrètement à n'importe quelle application web basée sur Express. Un ensemble complet de stratégies permet l'authentification à l'aide d'un nom d'utilisateur et d'un mot de passe.
