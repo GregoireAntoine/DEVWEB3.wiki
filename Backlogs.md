@@ -25,7 +25,7 @@ Mettre en place le bouton qui dirige vers cette page.
 Auteur : Grégoire Antoine/ Cotton Victor
 
 ### **US2 Accueil**
-En tant qu'utilisateur du site web je désir être au courant du fonctionnement de celui-ci, ainsi que de son but mais aussi de diverses informations générales sur la boulangerie.
+En tant qu'utilisateur du site web je désir lorsque j'arrive sur le site être tout de suite au courant du fonctionnement de celui-ci, ainsi que de son but mais aussi de diverses informations générales sur la boulangerie.
 
 **DESCRIPTION**
 Cette page devra fournir un panel d'informations et d'options reprise ci-dessous :
@@ -34,18 +34,17 @@ Cette page devra fournir un panel d'informations et d'options reprise ci-dessous
      1. Le but du site web
      2. Ces avantages
      3. Quelques produits phares.
- * Visualiser l'ensemble des informations concernant la boulangerie.
+ * Visualiser l'ensemble des informations concernant l'horaire de la boulangerie.
 
- * Un bouton "compris" en dessous de la page qui permettra à l'utilisateur d'accéder aux produits.
-
-Lorsque je me rend sur le site, j'arrive sur une page d'acceuil afin d'être mit au courant de ce que fait ce site. Avec en premier un Rectangle qui affichera un message de bienvenue. Ensuite un deuxième rectangle qui décrit l'utilité de ce site. Et enfin en dessous un deuxième rectangle qui décris les conditions d'utilisations du site.
+ * Un bouton "Accéder au produits" en dessous de la page qui permettra à l'utilisateur d'accéder aux produits.
 
 **ACCEPTATION**
-Etant donné que je me suis rendu sur ce site j'arrive sur cette page d'acceuil.
+Etant donné que je me suis rendu sur ce site j'arrive en premier lieu sur cette page d'acceuil.
 
 **TACHES TECHNIQUES**
-Mettre en place une page d'accueil regroupant les informations de la boulangerie, le message de bien venu et les conditions d'utilisations.
-
+* Mettre en place une page d'accueil regroupant les informations de la boulangerie, le message de bien venu et les conditions d'utilisations.
+* Mettre en place un bouton permettant de rediriger l'utilisateur vers la page de commande.
+* Mettre en place une route sur l'API qui permettra de récupérer les produits phares de la boulangerie.
 
 Auteur : Grégoire Antoine
 
