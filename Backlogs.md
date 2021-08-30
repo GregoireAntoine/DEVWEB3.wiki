@@ -69,7 +69,7 @@ En tant qu'utilisateur je désir voir l'assortiment de produits que je peux comm
 * Mettre en place des pages qui permettrons d'afficher tous les produits séparément suivant leurs nature.
 
 
-Auteur : Grégoire Antoine 
+Auteur : Grégoire Antoine/Victor Cotton
 
 
 ### **US4 Vérification commande**
@@ -88,7 +88,7 @@ mettre en place un bouton pour pouvoir modifier la commande en attente.
 Mettre en place un système de récupération des anciennes commandes
 Vérifier que le changement ne peut pas avoir lieu minimum 24h avant la livraison de la commande.
 
-Auteur : Grégoire Antoine
+Auteur : Grégoire Antoine/ Victor Cotton
 
 
 ### **US5 Inscription**  
